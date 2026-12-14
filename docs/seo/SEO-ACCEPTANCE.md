@@ -24,3 +24,5 @@ Reference docs (check current official docs and installed version before impleme
 - Google helpful content: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
 - Core Web Vitals: https://web.dev/articles/vitals
 - WCAG: https://www.w3.org/TR/WCAG22/
+
+Mandatory companion: [CONTENT-TRUST](CONTENT-TRUST.md) and [G05](../engineering/QUALITY-GATES.md). Raw HTML, HTTP status and useful content must be verified independently; financial claims also pass G03. References to BFF/server components and Google helpful-content guidance were checked for the hardening review on 2026-12-14; verify remaining references and installed versions when implementing. No ranking guarantee.

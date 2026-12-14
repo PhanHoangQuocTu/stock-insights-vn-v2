@@ -31,3 +31,5 @@ Use shared Button, Badge, Card, Table, Pagination, Skeleton, Empty, Alert, Dialo
 
 ## Implementation acceptance
 Token inventory and mapping, no raw colors except token definitions/approved exceptions, visual Storybook variants across both themes/locales/densities, typography and financial format tests, contrast, keyboard, reduced motion, mobile/desktop, System preference changes, persistence, no theme flash/hydration warnings, and consistent chart/status colors. Semantic HTML contract is mandatory. Theme scope and brand direction are approved in D01. Do not change the final font, add font dependencies or broaden the brand beyond that scope until the relevant decision is approved. Product style implementation is P1, not this document.
+
+Both agents and all UI roles follow [UX-QUALITY](UX-QUALITY.md), one token source, shared variants and reuse inventory. No new theme-specific component tree or competing style library. Every visual change records reused/adapted/new components, semantics, accessibility and states in both themes/locales. See G06 and user-advocate role for actual journey evidence.

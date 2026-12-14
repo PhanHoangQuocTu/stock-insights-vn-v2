@@ -20,3 +20,5 @@ Product capabilities: market overview and screening, sectors/heatmap, stock deta
 - New features after parity require separate scope and evidence.
 
 Success: every in-scope V1 capability is independently verified in V2; all valid indexable V1 URLs retain useful rendered content; financial outputs are consistent on identical snapshots; production is measurable and reversible.
+
+D13 quality direction: [data integrity](docs/business-rules/DATA-INTEGRITY.md), [SEO trust](docs/seo/CONTENT-TRUST.md), [professional UI/UX](docs/design/UX-QUALITY.md) and [quality gates](docs/engineering/QUALITY-GATES.md) apply to every release. Consistency on identical snapshots does not alone prove numerical correctness: verify independently against authoritative source definitions and expected values. Withhold unverified financial results instead of guessing; do not trade trust for SEO. All agents share the same rules, styles, components and evidence requirements.

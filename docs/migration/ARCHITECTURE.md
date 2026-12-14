@@ -24,3 +24,5 @@ Home/market/stock/sector: server-first, static stable content plus runtime/cache
 
 ## Architecture acceptance
 No upstream secrets in client assets; no duplicated engines; no cycles or broad client boundaries; typed contracts and dependency direction; production-equivalent behavior. Existing V2 conventions in AGENTS.md continue. Check local installed Next docs before use; official reference links in SEO acceptance. All new architectural abstractions require rationale and a test. See API mapping and performance.
+
+Mandatory companions: [SERVER-RELIABILITY](../architecture/SERVER-RELIABILITY.md), [DATA-INTEGRITY](../business-rules/DATA-INTEGRITY.md), [QUALITY-GATES](../engineering/QUALITY-GATES.md). Do not let separate agents create parallel APIs, stores, components or math engines; share contracts and assign one writer per overlapping scope. Treat unresolved provider definitions, hosting, cache semantics and numeric precision as blocked decisions, not implementation defaults.

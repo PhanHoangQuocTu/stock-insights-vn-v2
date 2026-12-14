@@ -12,3 +12,5 @@ Explicit per-resource freshness, cache identity (provider/symbol/exchange/resolu
 
 ## Reliability and observability
 Measure request count, p50/p95 latency, upstream timeout/429/5xx, cache hit, stale age, partial rows, payload bytes, render/bundle sizes and hydration errors. Structured non-sensitive logs, correlation ID, source and snapshot age; do not log personal data. Test realistic concurrency, cold start, provider outage, throttling, partial symbols, no network, retry storms, cache eviction and stale fallback. No invented SLA or TTL beyond observed V1; propose budgets after baseline. Report cold/warm measurements and compare to V1; block unapproved regressions.
+
+Mandatory companion: [SERVER-RELIABILITY](SERVER-RELIABILITY.md) and G07 in [QUALITY-GATES](../engineering/QUALITY-GATES.md). Establish comparable cold/warm route and controlled load profiles; record p50/p95/p99, variance, payload, request fanout, memory/CPU, hydration/JS and cache behavior. Approved performance optimization must not alter financial outputs, freshness semantics, semantic HTML or crawlability. No unmeasured optimization claims.

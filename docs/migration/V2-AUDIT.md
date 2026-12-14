@@ -21,3 +21,5 @@ Observed 314 tracked blobs, Next.js 16 App Router, React 19, strict TypeScript, 
 | AGENTS.md, CLAUDE.md | existing engineering rules retained; new migration contracts take precedence for product specifics |
 
 Open: actual dependency versions, baseline build/test output, browser runtime, deployment environment and provider contracts. Run existing quality gates at pinned baseline before code changes. Document incompatible V1/V2 assumptions rather than guessing. No package upgrade solely for migration.
+
+Phase 0 also verifies actual Claude/Codex versions, native role adapter discovery and effective permissions, approved MCP/skill/plugin availability and fallback per [TOOLING](../engineering/TOOLING.md); no local tools assumed. Review shared component/style catalog against [UX-QUALITY](../design/UX-QUALITY.md) and risk-based gate applicability. Native adapters in the docs branch are configuration artifacts, not tested runtime behavior.

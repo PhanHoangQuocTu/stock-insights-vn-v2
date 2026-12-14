@@ -11,6 +11,12 @@ StockFlow Vietnam V2 migration target built on the existing **Next.js 16 fronten
 
 Read [migration handbook](docs/migration/README.md), [PRODUCT](PRODUCT.md), [DESIGN](DESIGN.md), [SECURITY](SECURITY.md), [decision register](docs/migration/DECISIONS.md) and relevant linked contracts before work. Owner priority: SEO-first with mandatory feature parity, financial accuracy and production reliability. V1 pinned source defines existing behavior; V2 defines engineering conventions. No guessing; ask before implementing materially unclear requirements. Keep V1 read-only. No silent feature removal, formula change, new external service, dependency or irreversible data change. Respect approved scope and phase; Phase 0 is discovery/documentation only. Reuse V2 components/variants/tokens; follow semantic HTML contract and small client islands. D01 requires Light/Dark/System support and an evolved green StockFlow identity; verify both themes and never introduce dark-only assumptions. D01-F requires evidence-based comparison of Inter/JetBrains Mono versus Geist/Geist Mono; do not select or permanently change fonts before owner approval. Browser uses same-origin BFF, server calls shared server-only service directly. Preserve locale-prefixed existing public URLs and real status/canonical/hreflang. Distinguish target from implemented behavior; never claim unrun gates passed. Follow independent Claude/Codex workflow and record evidence. Where existing boilerplate rules describe the current demo rather than the migration target, follow the approved migration contracts; do not change source until phase authorized.
 
+## Mandatory task contract and roles
+
+Before any product task, explicitly read [Operating standard](docs/engineering/OPERATING-STANDARD.md), [Role catalog](docs/engineering/ROLE-CATALOG.md), [Tooling policy](docs/engineering/TOOLING.md), [Quality gates](docs/engineering/QUALITY-GATES.md) and the affected domain contracts. Every agent, including spawned agents, must read them; do not assume parent context or native skill auto-loading. `AGENTS.md` is the single shared entrypoint; native agent files are thin role adapters, not separate rules. SEO is the highest acquisition priority; financial correctness, data provenance, stability, security/privacy, feature parity, accessibility and reliability are hard release constraints, never traded for traffic or a green score. A known incorrect number or unverified material input blocks affected calculation/publication and release. V1 is a behavior baseline, not independent proof of correctness. No invented values, units, formulas, provider semantics, test results or user decisions. When materially incomplete/conflicting, give an evidence-backed question to the owner and stop the affected implementation; subagents relay questions to the orchestrator. Do not wait on unrelated read-only work.
+
+Assign named roles and a single writer for each file scope; reviewer independent, no edits. Discover available MCPs/skills/plugins at task start, use appropriate approved tools, record version/source/result and fallback; never install/enable/escalate permissions or send private source/secrets without approval. UI must reuse the same V2 tokens, primitives, finance views and localized content; no parallel component library. Follow [UI/UX contract](docs/design/UX-QUALITY.md), [financial data contract](docs/business-rules/DATA-INTEGRITY.md), [SEO trust contract](docs/seo/CONTENT-TRUST.md), [server reliability contract](docs/architecture/SERVER-RELIABILITY.md) and [verification protocol](docs/engineering/VERIFICATION.md). Every task has traceable requirements, acceptance, tests, evidence, review and stop conditions. Role adapters cannot override these rules. No merge, release or mandatory gate waiver for incorrect financial results, critical security, lost user data, broken core functions or critical indexability defects.
+
 ## Agent workflow
 
 Act as a senior engineer responsible for the change from requirements through verification. For UI work, also review hierarchy, accessibility and interaction on the supported viewports. For API or data work, review contracts, validation and failure behavior.
@@ -54,7 +60,7 @@ Before saying a change is finished, run and read the output of:
 2. Run `pnpm build-storybook` for changes to components, stories or their dependencies.
 3. For routes, locale, BFF or SEO changes, check the affected paths in both locales as applicable. Verify redirects, HTTP status, relevant headers, rendered metadata and network requests. Use a local fixture for the upstream response when possible.
 
-The project must stay at **zero errors and zero warnings** in all of these and in the browser console. A change that only "works" while printing warnings is not done. For UI changes, open the page (or the story) in a browser and check the console.
+The project must stay at **zero errors and zero warnings** in all applicable checks and in the browser console; investigate baseline warnings rather than hiding them. Run the risk-specific mandatory gates in QUALITY-GATES.md in addition to these baseline commands. Use an explicit N/A only for genuinely inapplicable checks with documented rationale and independent review. A change that only "works" while printing warnings is not done. For UI changes, open the page (or the story) in a browser and check the console.
 
 ## Architecture map
 
@@ -68,7 +74,8 @@ src/enums/enum.ts   shared enums
 src/types/          type.ts (shared types), translation.ts (message typing)
 src/hooks/          generic hooks, barrel `@/hooks`
 src/i18n/           routing, request, navigation
-src/lib/            cn(), seo.ts, og-image.tsx, theme.ts, cookies, validation
+src/lib/            cn(), seo.ts, og-image.tsx, theme.ts, cookies, validation; pure financial domain logic when migrated
+src/server/         proposed product server-only providers, services, cache, security (create only in approved phase)
 src/messages/       index.ts (registry + locale parity check) and <locale>/<namespace>.json
 src/modules/        page-level UI (Health is the example); pages in src/app stay thin
 src/stores/         Zustand (session, modal)
@@ -91,14 +98,14 @@ src/proxy.ts        next-intl locale negotiation (Next 16 renamed middleware.ts 
 - Use `useTranslations` from `@/hooks` in Client Components and `useTranslationsServer` from `@/hooks/useTranslationsServer` on the server (pass `locale` inside `generateMetadata`). Never import `useTranslations` or `getTranslations` from `next-intl` directly; Biome fails on it.
 - Never hardcode user-visible strings. Add them to `src/messages/en/<ns>.json` **and every other locale** in the same change. A missing or extra key in any locale breaks `pnpm type-check` (error lists `missing` / `extra`). ICU placeholders must match across locales (tested).
 - New namespace or locale: register it in `src/messages/index.ts` (and `LOCALES`, `LOCALE_LABELS`, `LOCALE_OG` in `src/i18n/routing.ts` for a locale).
-- Use `Link`, `useRouter`, `usePathname` from `@/i18n/navigation`, not `next/navigation`.
+- Use `Link`, `useRouter`, `usePathname` from `@/i18n/navigation` for locale-aware client routing. Native framework functions such as `notFound()` and server `redirect()` are allowed where appropriate after verifying installed Next/next-intl behavior; do not replace locale-aware navigation with an unlocalized path.
 - Do not export `useTranslationsServer` from the `@/hooks` barrel: it would pull `next-intl/server` into client bundles.
 - Pass an explicit locale to server translations in Route Handlers and Server Actions; `next/root-params` is unavailable in those contexts.
 
 ## API layer
 
 - The browser never calls upstream directly. Browser code uses the BFF at `/api/*`. The current demo has `getApiRequestClient()` and a direct `request` client; product Server Components and Route Handlers share server-only services. `NEXT_PUBLIC_API_URL` is the demo setting, not a place for credentials. See migration API mapping.
-- New domain: `src/api/<domain>/{keys,requests,queries,mutations,type,index}.ts` plus a mirroring Route Handler `src/app/api/<domain>/route.ts`. Copy `src/api/posts`.
+- New domain: `src/api/<domain>/{keys,requests,queries,type,index}.ts` plus schema/mutations only when required and a mirroring Route Handler under `src/app/api/`. Reuse `src/api/posts` as a pattern, not its demo contracts.
 - Validate parameters and bodies in Route Handlers, check authorization where protected data is accessed, and forward only the headers required by the upstream contract. Use `src/proxy.ts` for locale negotiation and lightweight request routing. Keep upstream calls and authorization in the relevant Route Handler or server code.
 - `/proxy/posts` is a read-only alias for the bundled demo. The README lists the posts files and JSONPlaceholder configuration to remove or replace when adopting this boilerplate.
 - Errors reaching callers are normalised `IApiError` (`status`, `message`, `code`, `details`).
@@ -117,12 +124,12 @@ src/proxy.ts        next-intl locale negotiation (Next 16 renamed middleware.ts 
 - The CLI may write `from "cn"` imports: change to `@/lib/utils` and make sure no `cn` package lands in `package.json`.
 - `src/components/ui/sonner.tsx` must import `useTheme` from `@/components/providers/ThemeProvider` (first-party provider; `next-themes` was removed on purpose). Re-apply after overwriting.
 - Do not hand-edit `ui/` files for app behaviour; wrap them in `src/components` instead.
-- Every new component gets a `*.stories.tsx` next to it. Async Server Components cannot render in Storybook: split a presentational view (see `LanguageSwitcherView`).
+- Every new presentational/reusable UI component gets a `*.stories.tsx` next to it; for purely non-visual components or async Server Components, document N/A for a standalone story and test the actual route or a separated presentational view (see `LanguageSwitcherView`). Do not make server components client solely for Storybook.
 - `useSwitchLanguage` does a full page load on purpose (avoids a React 19 script warning); do not change it back to `router.replace`.
 
 ## Environment
 
-Only three variables exist: `NEXT_PUBLIC_APP_ENV`, `NEXT_PUBLIC_APP_URL`, `NEXT_PUBLIC_API_URL`. They are parsed in `src/constants/env.ts`; read env only through `env`. Do not add variables, API keys or secrets without the user asking. `NEXT_PUBLIC_*` is inlined at build time, so Docker takes them as build args. Never commit `.env*` files except `.env.example`.
+At the boilerplate baseline three variables exist: `NEXT_PUBLIC_APP_ENV`, `NEXT_PUBLIC_APP_URL`, `NEXT_PUBLIC_API_URL`, parsed in `src/constants/env.ts`. In the product, use validated public config and a separate server-only validated config boundary; never expose server config via client barrels. See D03 and the server reliability contract. Do not add variables, API keys or secrets without the user asking. `NEXT_PUBLIC_*` is inlined at build time, so Docker takes them as build args. Never commit `.env*` files except `.env.example`.
 
 ## Dependencies and tooling gotchas
 

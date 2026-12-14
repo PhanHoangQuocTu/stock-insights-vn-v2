@@ -6,7 +6,7 @@ Each phase has a single writer, independent reviewer, branch/worktree, evidence 
 
 | Phase | Deliverable | Exit condition |
 |---|---|---|
-| P0 | Full source audit, baseline tests, route/API/storage/component manifests, owner decision register, Search Console baseline if accessible | matrices expanded with evidence, gates and blockers recorded; no product changes |
+| P0 | Full source audit, baseline tests, route/API/storage/component manifests, owner decision register, Search Console baseline if accessible | matrices expanded to interaction/field/URL/component level with evidence, tool and role discovery, baseline checks and owner questions; no product changes |
 | P1 | Product foundation: Light/Dark/System and evolved green brand (D01), tokens, layout, font evaluation then owner-approved selection (D01-F), semantic components, locale/URL/metadata | Storybook & a11y in both themes, System preference/SSR checks, font decision evidence, locale/canonical tests, no new unapproved branding |
 | P2 | Server services/BFF, providers, validation, cache/freshness and security | API parity/failure/ETag tests, secret isolation, measured budget |
 | P3 | Engine migration with fixtures/oracle | financial differential, cross-surface invariants |
@@ -14,9 +14,11 @@ Each phase has a single writer, independent reviewer, branch/worktree, evidence 
 | P5 | Glossary, Guide, About, Legal, Donate | content and URL parity, internal links, static render, schema |
 | P6 | Portfolio, Watchlist, Alerts, Compare | local migration, data retention and regression, noindex |
 | P7 | AI, analytics, consent, ads, integrations | approved scope/contracts, no-key/quota fallback, privacy and performance |
-| P8 | independent full parity/security/a11y review | all findings resolved or owner-approved exception |
+| P8 | independent full parity/security/a11y review | all mandatory gates pass; no P0/P1 or incorrect financial result; only approved noncritical residual risk/scope exception |
 | P9 | SEO/performance final gate | full manifest crawl, CWV/lab baseline, no critical SEO defects |
 | P10 | staging and production cutover rehearsal/release | owner go/no-go, rollback verified |
 | P11 | post-release monitoring | record search and reliability deltas; triage regressions |
 
 Current status: documentation specification created; P0 audit not complete and no runtime/build or deployment verified. Do not mark P0 complete merely because these files exist. Start with [Claude kickoff](../engineering/CLAUDE-KICKOFF.md).
+
+All phases use [OPERATING-STANDARD](../engineering/OPERATING-STANDARD.md), [ROLE-CATALOG](../engineering/ROLE-CATALOG.md), [QUALITY-GATES](../engineering/QUALITY-GATES.md) and [TASK-TEMPLATES](../engineering/TASK-TEMPLATES.md). P0 must record actual CLI/tool/adapter availability, independent financial reference and field-level dictionary, verified command inventory, baseline evidence or explicit blockers. P0 documents alone are not a pass. Unresolved material decision blocks the affected work; do not start P1 or later until owner approves phase scope and required readiness.
