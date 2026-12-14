@@ -59,3 +59,12 @@ Next verification: review this checkpoint PR diff, pinned vendored blobs and act
 | VFY-027 | MR-04; V2 dec73aaa356e9ab65b380d0bb7890fccceb3f9c0 | .nvmrc 26.14.0, packageManager pnpm@12.25.1, CI uses pins and Docker defaults aligned; PR/main CI completed success. | PASS static pin alignment and observed CI; exact runner/local version output not independently measured; local MR-04 incomplete. |
 
 Scoped PR delegation recorded in [decisions](../migration/DECISIONS.md); no mandatory product gate or independent review waived.
+
+## P0 verification mapping — 2026-12-14
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-028 | P0 URL evidence; PR #5 head 50884e27781cdd490d7fe49822e0778a03f78a68 | [CI 49253224780](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49253224780) completed success, quality/builds and Docker success; exact eight docs paths, 52 relative destinations, serialized TSV expansion matched 1370 pinned XML URL/date pairs. PR #5 merged at 4be614ebb2d003478eb8a377fa4d5b97b6d6095c, tree 068b84fd68456faa8d846c9d8422bac743e9fc44 identical to reviewed PR; V1 pin unchanged. | PASS scoped docs/CI and exact merge tree; main CI independently verify; not product G05. |
+| VFY-029 | P0 verification mapping; V1 0119642e3c4da48b7f4e1b81aa97252e3e4db06d | [Verification map](../migration/evidence/P0/verification-map.md): package manifest and principal assertion/exit excerpts of 18/18 specialized scripts inspected, immutable source blobs recorded; mapped checks and limitations to V2 risk gates. Semantic survey does not fail on findings, hydration preview skips stock H1, feature numeric filter checks P/E only against captured data. | PASS entrypoint/major assertion-group inventory; full helper/control-flow review and actual tests NOT RUN; product gates BLOCKED/NOT RUN. No independent product sign-off. |
+
+Continue safe P0 source inventory without repeating completed samples. Read full referenced source/fixtures before implementing replacement tests. No phase promotion.
