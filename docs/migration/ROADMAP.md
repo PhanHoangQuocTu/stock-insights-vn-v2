@@ -19,7 +19,7 @@ Each phase has a single writer, independent reviewer, branch/worktree, evidence 
 | P10 | staging and production cutover rehearsal/release | owner go/no-go, rollback verified |
 | P11 | post-release monitoring | record search and reliability deltas; triage regressions |
 
-Current status: documentation specification created; P0 audit not complete and no runtime/build or deployment verified. Do not mark P0 complete merely because these files exist. Start with [Claude kickoff](../engineering/CLAUDE-KICKOFF.md).
+Current status: documentation specification and three runtime audit reports exist; P0 product discovery is incomplete. Earlier V2 baseline CI succeeded, but migration runtime/build/deployment is not verified. See [environment readiness](../engineering/ENVIRONMENT-READINESS.md), [task board](../progress/TASK-BOARD.md) and [runtime-neutral kickoff](../engineering/CLAUDE-KICKOFF.md). Do not mark P0 complete merely because docs exist.
 
 All phases use [OPERATING-STANDARD](../engineering/OPERATING-STANDARD.md), [ROLE-CATALOG](../engineering/ROLE-CATALOG.md), [QUALITY-GATES](../engineering/QUALITY-GATES.md) and [TASK-TEMPLATES](../engineering/TASK-TEMPLATES.md). P0 must record actual CLI/tool/adapter availability, independent financial reference and field-level dictionary, verified command inventory, baseline evidence or explicit blockers. P0 documents alone are not a pass. Unresolved material decision blocks the affected work; do not start P1 or later until owner approves phase scope and required readiness.
 
