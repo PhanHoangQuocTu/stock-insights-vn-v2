@@ -7,7 +7,7 @@ Each phase has a single writer, independent reviewer, branch/worktree, evidence 
 | Phase | Deliverable | Exit condition |
 |---|---|---|
 | P0 | Full source audit, baseline tests, route/API/storage/component manifests, owner decision register, Search Console baseline if accessible | matrices expanded with evidence, gates and blockers recorded; no product changes |
-| P1 | Product foundation: tokens, layout, theme/font after approval, semantic component patterns, locale/URL/metadata | Storybook & a11y, locale/canonical tests, no new unapproved branding |
+| P1 | Product foundation: Light/Dark/System and evolved green brand (D01), tokens, layout, font evaluation then owner-approved selection (D01-F), semantic components, locale/URL/metadata | Storybook & a11y in both themes, System preference/SSR checks, font decision evidence, locale/canonical tests, no new unapproved branding |
 | P2 | Server services/BFF, providers, validation, cache/freshness and security | API parity/failure/ETag tests, secret isolation, measured budget |
 | P3 | Engine migration with fixtures/oracle | financial differential, cross-surface invariants |
 | P4 | Home, Market, StockDetail, Sectors | core feature parity, server HTML/SEO, performance and responsive verification |

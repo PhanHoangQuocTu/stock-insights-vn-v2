@@ -7,8 +7,8 @@ Observed 314 tracked blobs, Next.js 16 App Router, React 19, strict TypeScript, 
 | Existing | Assessment / migration action |
 |---|---|
 | src/components/ui, form-field, common, layouts | Reuse as baseline; verify rendered semantics, variants, stories before introducing wrappers |
-| src/styles/globals.css | Neutral light/dark tokens and responsive spacing; adopt StockFlow semantic roles via approved theme |
-| src/config/fonts.ts | Existing font pipeline; verify Vietnamese glyphs, metrics and font decision |
+| src/styles/globals.css | Neutral light/dark tokens and responsive spacing; adopt StockFlow semantic roles for approved Light/Dark/System and evolved green brand (D01) |
+| src/config/fonts.ts | Existing font pipeline; compare Geist/Geist Mono with Inter/JetBrains Mono per D01-F and font evaluation; final owner choice pending |
 | src/modules/Health, src/api/posts | Pattern reference only; remove demos after replacement and owner scope confirmation |
 | src/api/axios.ts | Direct + BFF clients exist; isolate server-only credentials and multi-provider access |
 | src/proxy.ts | next-intl middleware; no heavy API requests here |

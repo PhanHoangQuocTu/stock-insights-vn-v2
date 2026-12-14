@@ -14,7 +14,7 @@ Product capabilities: market overview and screening, sectors/heatmap, stock deta
 
 - Explain each figure and signal; show insufficient/old data without pretending it is live. AI narrates facts, not a competing recommendation.
 - Keep existing public URL/domain and bilingual search footprint; no accidental account or tracking migration.
-- Design direction inherited from V1: dark numbers-first workspace, green accent, calm hierarchy. Exact V2 visual decisions and theme scope are in [decision register](docs/migration/DECISIONS.md); do not add a user-facing light theme without approval.
+- Approved V2 design direction (D01): retain StockFlow's green identity and numbers-first, calm hierarchy while upgrading the full UI/UX. Support Light, Dark and System appearance using the existing V2 theme foundation. Both themes must have equal functional and accessibility quality. Evaluate V1 and V2 font pairs before a final owner-approved choice (D01-F). See [decision register](docs/migration/DECISIONS.md).
 - No speculative features, fabricated market data, brokerage execution, investment guarantees or invented endorsements. No migration of user data to an external server.
 - Existing monetization and tracking behavior must be inventoried, then ported without weakening consent or performance; credentials/configuration require owner approval.
 - New features after parity require separate scope and evidence.
