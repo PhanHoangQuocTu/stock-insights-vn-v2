@@ -33,3 +33,17 @@ For each relevant capability: name, runtime/version/source, task purpose, used/n
 Official adapter references checked 2026-12-14: [Claude subagents](https://code.claude.com/docs/en/sub-agents), [Codex subagents](https://developers.openai.com/codex/subagents). Confirm local versions and discovery before use; configuration files alone are not runtime verification. Antigravity installed help/guide and actual discovery must establish its schema; until verified use canonical role fallback. See [compatibility](RUNTIME-COMPATIBILITY.md).
 
 D15 is a product-runtime exclusion, not a ban on MCP/skills/plugins for development. Continue using approved relevant developer tools (GitHub, docs/Context7, browser, etc.) with least privilege. Do not copy V1 Lovable-generated product MCP server/SDK or editor integrations into V2, and do not disable unrelated agent tools due to this decision. Any new independent product MCP implementation requires D06 confirmation and security/provider review. Storybook's existing Vite-based builder is an independent development tool, not Vite product runtime; preserve it. See [legacy exclusions](../migration/LEGACY-EXCLUSIONS.md).
+
+## Selected P0 execution profile — 2026-12-14
+
+[Runtime/skills evidence](../migration/evidence/P0/runtime-skills.md) supports a minimal useful profile, not blanket installation/activation authorization. Prefer local read-only Codex for P0, conditional agy fallback; Claude hardening deferred, do not stop unrelated work. Use pinned Git objects for independent source discovery if local runtime blocked.
+
+| Capability | Selection and boundary |
+| --- | --- |
+| CodeGraph | Keep approved local MCP; explicit absolute projectPath and source cross-check. MR-06 exclusions/nested indexes pending. |
+| Framework docs | Canonical contracts, approved offline guidelines, installed-version Next docs or official version-matched fallback. Context7 disabled in tested sessions; consider only for missing public library/version information, no private source upload, unapproved npx download or auto-upgrade. |
+| UI/browser | Existing Vitest/Storybook; use approved local browser/diagnostics when environment permits. No unverified Playwright/DevTools MCP install or remote upload. |
+| Hooks/plugins | Retain isolated/disabled agy memory, Superpowers, Context7 and Unity state and tested Codex flags. No blanket restoration/activation; global config is owner-managed. |
+| GitHub | Scoped verified PR delivery and read-only pinned evidence authorized under [delegation](../migration/DECISIONS.md). Local CLIs do not automatically share ChatGPT connector. |
+
+MR-04: .nvmrc 26.14.0, packageManager pnpm@12.25.1, CI setup-node reads .nvmrc and pnpm/action-setup manifest, Docker default NODE_VERSION 26.14.0 installs manifest pnpm pin. Main CI 49251768791 success at PR #4 merge tree. Actual local versions and installed Next docs still unverified; no upgrades or new dependencies implied. Reconcile local HEAD and mount, stop previous StockFlow runtime and verify exact versions before local work. Do not repeat passing smoke tests without changed environment.
