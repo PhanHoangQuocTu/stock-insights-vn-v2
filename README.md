@@ -2,6 +2,10 @@
 
 **Current state: documentation and agent configuration only; the running application is still the existing Next.js boilerplate.** For product work, start with [AGENTS.md](AGENTS.md), [migration handbook](docs/migration/README.md) and [Phase 0 readiness](docs/engineering/PHASE-0-READINESS.md). The boilerplate notes below are retained as baseline reference, not additional product requirements. Preserve V1's no mandatory login and browser-local personal data; do not adopt demo authentication, APIs or branding as product requirements. No feature development or new tooling/dependency without approved scope. Review [decisions](docs/migration/DECISIONS.md) and [automation plan](docs/engineering/AUTOMATION-PLAN.md).
 
+## AI coding runtime and continuity
+
+Claude Code, Codex and Google Antigravity CLI (`agy`) are alternatives, not concurrent collaborators: use one top-level runtime at a time and switch when usage requires. Start in V2, keep sibling V1 read-only at its pinned SHA, verify actual security boundary before writes. Read [multi-runtime policy](docs/engineering/MULTI-RUNTIME.md), [compatibility and audit launch examples](docs/engineering/RUNTIME-COMPATIBILITY.md), [runtime security](docs/engineering/RUNTIME-SECURITY.md), [skill governance](docs/engineering/SKILL-GOVERNANCE.md) and [readiness](docs/engineering/ENVIRONMENT-READINESS.md). Do not assume flags, skills, hooks or native roles behave identically. Use [current state](docs/progress/CURRENT-STATE.md), [task board](docs/progress/TASK-BOARD.md), [handoff](docs/progress/HANDOFF.md) and [verification log](docs/progress/VERIFICATION-LOG.md) to resume; review independently and sequentially. [Continuity protocol](docs/engineering/AGENT-CONTINUITY.md). Product implementation remains blocked pending applicable readiness and owner scope.
+
 ## Original Next.js Frontend Boilerplate
 
 A **Next.js 16** frontend starter: App Router, React 19, TypeScript, Tailwind CSS v4, shadcn/ui, i18n (English and Vietnamese), SEO foundations, TanStack Query, Zustand, Storybook, Vitest, Docker and CI.
@@ -29,7 +33,7 @@ Clone it, rename it, and adapt the bundled examples to your app.
 ## Quick start
 
 ```bash
-nvm install                         # Node LTS from .nvmrc
+nvm install                         # exact Node version from .nvmrc (authorized setup only)
 nvm use
 npm install --global --ignore-scripts "$(node -p "require('./package.json').packageManager")"
 pnpm install --frozen-lockfile
@@ -255,7 +259,7 @@ docker compose up --build        # app behind nginx on http://localhost:8080
 
 Dependencies track stable releases that meet the pnpm release-age policy (`minimumReleaseAge`). Dependency install scripts require an entry under `allowBuilds` in `pnpm-workspace.yaml`. `@types/node` follows the Node major pinned in `.nvmrc`.
 
-Update everything with `pnpm up --latest`, then run `pnpm check` and `pnpm build`.
+Only update dependencies with owner-approved scope, version/peer compatibility and security review; run the applicable checks and preserve the pinned toolchain until an approved change.
 
 ## Contributing and license
 

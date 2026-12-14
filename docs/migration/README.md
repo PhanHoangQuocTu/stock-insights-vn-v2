@@ -1,6 +1,6 @@
 # StockFlow V2 migration handbook
 
-This is the entry point for Claude Code, Codex and human reviewers. Owner approved SEO-first, feature parity, reliability, existing V2 foundation reuse, a unified style system and meaningful component boundaries. No product code has been changed by this documentation package.
+This is the entry point for Claude Code, Codex, Antigravity and human reviewers. Owner approved SEO-first, feature parity, reliability, existing V2 foundation reuse, a unified style system and meaningful component boundaries. No product code has been changed by this documentation package.
 
 ## Pinned evidence
 
@@ -18,7 +18,7 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 4. [SEO migration](SEO-MIGRATION.md), [Dynamic SEO architecture (D14)](../seo/DYNAMIC-SEO-ARCHITECTURE.md), [semantic HTML](../seo/SEMANTIC-HTML.md), [SEO acceptance](../seo/SEO-ACCEPTANCE.md), [Legacy exclusions (D15)](LEGACY-EXCLUSIONS.md).
 5. [Design system](../design/DESIGN-SYSTEM.md), [component architecture](../design/COMPONENT-ARCHITECTURE.md), [component inventory](../design/COMPONENT-INVENTORY.md).
 6. [Test strategy](TEST-STRATEGY.md), [performance](../architecture/PERFORMANCE.md), [release](../release/RELEASE-PLAN.md).
-7. [Roadmap](ROADMAP.md), [agent workflow](../engineering/AGENT-WORKFLOW.md), [Claude kickoff](../engineering/CLAUDE-KICKOFF.md).
+7. [Roadmap](ROADMAP.md), [agent workflow](../engineering/AGENT-WORKFLOW.md), [runtime-neutral kickoff](../engineering/CLAUDE-KICKOFF.md). Read [multi-runtime](../engineering/MULTI-RUNTIME.md), [continuity](../engineering/AGENT-CONTINUITY.md), [readiness](../engineering/ENVIRONMENT-READINESS.md) and [current state](../progress/CURRENT-STATE.md) before starting or switching.
 8. Mandatory every-task contracts: [Operating standard](../engineering/OPERATING-STANDARD.md), [Roles](../engineering/ROLE-CATALOG.md), [MCP/skills/plugins](../engineering/TOOLING.md), [Quality gates](../engineering/QUALITY-GATES.md), [Verification](../engineering/VERIFICATION.md), [Task and evidence templates](../engineering/TASK-TEMPLATES.md).
 9. Specialist contracts: [Data integrity](../business-rules/DATA-INTEGRITY.md), [SEO content and trust](../seo/CONTENT-TRUST.md), [UI/UX quality](../design/UX-QUALITY.md), [Font evaluation](../design/FONT-EVALUATION.md), [Server reliability](../architecture/SERVER-RELIABILITY.md).
 10. [Documentation review and remediation](DOCUMENTATION-REVIEW.md).

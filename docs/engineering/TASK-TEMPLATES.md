@@ -5,7 +5,8 @@ Use stable IDs and concise but complete records. Do not include secrets or real 
 ## Task brief (before writing)
 ```text
 Task ID / phase / owner authorization:
-V1 SHA / V2 base SHA / branch / file ownership:
+Runtime/version / outgoing runtime confirmed inactive / effective permissions:
+V1 SHA / V2 original code baseline / task base + actual HEAD / branch / worktree / file ownership:
 Objective and out of scope:
 Feature IDs and affected routes:
 Risk classes / gate IDs / assigned roles:
@@ -43,6 +44,23 @@ Deliverable links or paths:
 Recommended next role and required gates:
 Status / blockers / not run:
 ```
+
+## Runtime checkpoint / resume (D16)
+```text
+Task ID / phase / explicit owner authorization / timestamp + timezone:
+Outgoing runtime/version / role / stopped or unknown / running processes:
+V1 pinned SHA / V2 code baseline / task base + actual HEAD / branch/worktree:
+Staged/unstaged/untracked paths and ownership / diff or fingerprint reference:
+Completed acceptance / in-progress / remaining work / changed paths and why:
+Evidence IDs / commands + exit/counts / versions/config/fixtures / artifacts:
+Independent reviewer identity and reviewed SHA/diff / stale evidence:
+Open decisions / findings / blocked or not-run mandatory gates:
+Next authorized action / limits / stop conditions / owner question:
+Incoming runtime verification of Git/diff, instructions, permission and tools:
+Status / interruption or reconciliation notes:
+```
+
+Persist only within authorized documentation scope in [handoff](../progress/HANDOFF.md), [state](../progress/CURRENT-STATE.md), [board](../progress/TASK-BOARD.md) and [verification log](../progress/VERIFICATION-LOG.md); use [continuity protocol](AGENT-CONTINUITY.md). Read-only audits return terminal evidence only.
 
 ## Review findings
 ```text
