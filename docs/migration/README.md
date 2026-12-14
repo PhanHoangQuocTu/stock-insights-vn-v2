@@ -10,6 +10,8 @@ This is the entry point for Claude Code, Codex and human reviewers. Owner approv
 
 ## Reading order
 
+Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared rules and only the specialist contracts applicable to each assigned task; the orchestrator maintains the complete requirement/evidence map. [Automation plan](../engineering/AUTOMATION-PLAN.md) defines future enforceable checks; documentation alone is not CI enforcement.
+
 1. [PRODUCT](../../PRODUCT.md), [AGENTS](../../AGENTS.md), [DESIGN](../../DESIGN.md), [SECURITY](../../SECURITY.md).
 2. [V1 audit](V1-AUDIT.md), [V2 audit](V2-AUDIT.md), [feature matrix](FEATURE-MATRIX.md), [decision register](DECISIONS.md).
 3. [Architecture](ARCHITECTURE.md), [API mapping](API-MAPPING.md), [data migration](DATA-MIGRATION.md), [financial rules](../business-rules/FINANCIAL-INVARIANTS.md).

@@ -1,6 +1,6 @@
 # Claude Code — Phase 0 kickoff prompt
 
-Use this prompt in the V2 repository after reviewing the documentation branch. Keep V1 in a separate read-only checkout at 0119642e3c4da48b7f4e1b81aa97252e3e4db06d. Do not checkout or change V1 on the V2 branch. V2 foundation snapshot: 54bd40459e6d060cdc76ddc65f9483d547e752c2. Read the actual current V2 HEAD and document drift.
+Use this prompt in the V2 repository after reviewing the documentation branch. First follow [PHASE-0-READINESS](PHASE-0-READINESS.md); produce its evidence register, use actual loaded roles/tools, and distinguish docs readiness from implementation readiness. Read [AUTOMATION-PLAN](AUTOMATION-PLAN.md) and map every applicable V1 legacy check to an enforceable V2 equivalent. Do not add CI or dependencies in the read-only discovery phase. Keep V1 in a separate read-only checkout at 0119642e3c4da48b7f4e1b81aa97252e3e4db06d. Do not checkout or change V1 on the V2 branch. V2 foundation snapshot: 54bd40459e6d060cdc76ddc65f9483d547e752c2. Read the actual current V2 HEAD and document drift.
 
 ```text
 Role: Senior Software Architect + Business Analyst + Technical SEO Engineer + QA Lead.

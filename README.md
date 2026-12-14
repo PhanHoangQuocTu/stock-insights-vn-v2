@@ -1,4 +1,8 @@
-# Next.js Frontend Boilerplate
+# StockFlow V2 — migration workspace
+
+**Current state: documentation and agent configuration only; the running application is still the existing Next.js boilerplate.** For product work, start with [AGENTS.md](AGENTS.md), [migration handbook](docs/migration/README.md) and [Phase 0 readiness](docs/engineering/PHASE-0-READINESS.md). The boilerplate notes below are retained as baseline reference, not additional product requirements. Preserve V1's no mandatory login and browser-local personal data; do not adopt demo authentication, APIs or branding as product requirements. No feature development or new tooling/dependency without approved scope. Review [decisions](docs/migration/DECISIONS.md) and [automation plan](docs/engineering/AUTOMATION-PLAN.md).
+
+## Original Next.js Frontend Boilerplate
 
 A **Next.js 16** frontend starter: App Router, React 19, TypeScript, Tailwind CSS v4, shadcn/ui, i18n (English and Vietnamese), SEO foundations, TanStack Query, Zustand, Storybook, Vitest, Docker and CI.
 
@@ -43,7 +47,7 @@ Open [`/health`](http://localhost:3000/health) or `/vi/health` to see the exampl
 - Set `NEXT_PUBLIC_APP_URL` to the public origin, `NEXT_PUBLIC_APP_ENV` to the deployment environment, and `NEXT_PUBLIC_API_URL` to the intended backend **at build time**. Public environment variables are exposed to the browser; do not put secrets in them.
 - Follow the [posts demo removal checklist](#remove-the-posts-demo) when connecting a real backend. Review locale routing, supported languages, indexable routes and SEO metadata for the new product.
 - Review image host restrictions in `next.config.ts`, security headers, proxy behavior and deployment configuration for the target environment.
-- Implement and review authentication for the product. The included session store is a starting point, not a complete auth system: its tokens are stored in JavaScript-accessible cookies, not HttpOnly cookies. Choose storage and session protection appropriate to your threat model.
+- Review the demo session store (JavaScript-accessible cookies, not HttpOnly). StockFlow V2 must not introduce authentication or cloud storage merely because the boilerplate provides session helpers. Inventory/remove or retain unused demo behavior only in approved scope. If future authentication is requested, require a separate threat model and owner approval.
 - Review third-party dependencies and asset licenses, and configure CI, vulnerability reporting and repository settings for your own project.
 
 The examples and defaults are intended to be adapted and reviewed before production use.

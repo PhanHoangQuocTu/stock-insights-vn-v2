@@ -1,0 +1,73 @@
+# Phase 0 readiness and evidence-first execution
+
+Practical entrypoint for the main Claude Code or Codex session. Canonical rules: [AGENTS](../../AGENTS.md), [operating standard](OPERATING-STANDARD.md), [roles](ROLE-CATALOG.md), [quality gates](QUALITY-GATES.md), [verification](VERIFICATION.md), [templates](TASK-TEMPLATES.md). This runbook does not replace them. Scope is discovery and documentation only until the owner authorizes implementation. Do not install packages, change settings, mutate product source or remote systems, or call live upstreams without appropriate approval. Execute read-only work first, ask for missing inputs before affected changes.
+
+## 1. Local preflight
+
+In the V2 working directory inspect:
+```bash
+git status --short --branch
+git branch --show-current
+git rev-parse HEAD
+git log -1 --oneline
+node --version
+pnpm --version
+claude --version
+codex --version
+```
+Use only commands available locally; report missing commands, not guessed output. Confirm repository identity and the separate V1 checkout path with the owner; read V1 HEAD/status, pinned SHA `0119642e3c4da48b7f4e1b81aa97252e3e4db06d` and compare current/production references. V2 code baseline `54bd40459e6d060cdc76ddc65f9483d547e752c2` is not the same as current docs HEAD; capture both. Never silently change baseline after tests. No V1 edits. If checkout/clone/dependencies/environment is missing, request approval, use isolated worktree, preserve user files. Check actual .nvmrc/packageManager per repository. V2 inspected .nvmrc 26.14.0, pnpm@12.25.1; not an instruction to upgrade the environment. Never print secrets, auth tokens, full env or private config. No reset, clean, or checkout over changes.
+
+## 2. Agent and capability smoke tests
+
+Read AGENTS.md, current task, decisions and mandatory core contracts; load task-relevant specialist docs by role. Verify effective global/project/nested instructions, managed policies, duplicate role names and permissions; do not overwrite user/global config. Codex default combined instruction size limit is documented as 32 KiB (local configuration can differ). The previous AGENTS.md is about 19k characters; total loaded bytes may be larger. Put hard rules first, explicitly read linked documents, verify no truncation/override; after compaction or resumed session reread current task, source SHAs, decisions and rules. Claude imports AGENTS.md through CLAUDE.md; verify actual import and adapter discovery. Sources: [Codex instructions](https://developers.openai.com/codex/guides/agents-md), [Codex subagents](https://developers.openai.com/codex/subagents), [Claude subagents](https://code.claude.com/docs/en/sub-agents). Check installed-version syntax. Use actual runtime discovery/help (for example Claude /agents, /mcp, /doctor if supported), record relevant tools/skills/plugins and names/versions. Do not reveal secrets or install anything.
+
+Confirm all 17 role IDs in both runtimes, shared entrypoint, intended read-only vs writer permissions, actual effective sandbox and MCP write capability. Read-only reviewers must use safe parent mode and actual read-only operations; Claude parent modes can override plan mode, Codex/MCP permissions may differ. Do not use bypass/auto-approval to force roles to work. Validate in disposable workspace without real data, remote write or destructive commands. If read-only cannot be assured, do not delegate with that capability; use constrained manual review and mark limitation. Start small read-only smoke tests for researcher and financial-data-reviewer (locate a file, identify shared rules, return evidence/unknown), plus controlled test role dry run if permitted. A synthetic missing-unit request should produce BLOCKED + owner question, not guessed value; a reviewer must not implement the fix. Use only relevant roles, not all 17 for each task. Record actual results; text config validation is not runtime proof.
+
+## 3. Baseline verification
+
+Inspect package scripts and environment requirements before running. Authorized dependency install uses repository pinned manager/frozen lockfile; no upgrade or lockfile edits. Use copied local .env.example only when needed and approved, no live secrets or production telemetry. Baseline tests/build may create generated files: use authorized disposable worktree and capture status before/after. Never edit V1 tracked files. Read exit codes/output/warnings; stop servers started. Do not assume a failed tool is a failed product test.
+
+V2 scripts observed: `pnpm lint`, `pnpm format:check`, `pnpm type-check`, `pnpm test`, `pnpm verify` (check + build), `pnpm test:coverage`, `pnpm build-storybook`, `pnpm build`, `pnpm start` (standalone script). Run according to authorized scope; V2 demo health route is baseline only. Use approved fixture server for integration; no accidental production ads/GA/upstream traffic. V1 `pnpm verify` includes typechecks/lint/test, not build or specialized checks. Inspect V1 build generation/prerender and network behavior before execution. Use controlled fixtures, no production load.
+
+### Preserve V1 verification knowledge (18 specialized scripts)
+
+Pinned V1 package.json and scripts tree were inspected. Map each to V2 behavior and gates. Do not blindly execute Vite-specific scripts against Next.js or drop them because framework changed.
+
+| V1 commands (pnpm run ...) | V2 mandatory equivalent / evidence | Gate |
+|---|---|---|
+| verify:home, verify:landing, verify:features | Home content and core feature journeys, correct links/actions | G02/G05/G06/G09 |
+| verify:stock-seo, verify:schema, verify:semantics | raw HTML full URL manifest, structured data and native semantics | G05/G06 |
+| verify:glossary, verify:sectors | content parity, slug/status, filters/navigation, links | G02/G05/G09 |
+| verify:market-filters | exchange/signal/sector/search/screener/sort and snapshot accuracy | G02/G03/G09 |
+| verify:a11y, verify:a11y-interactions | accessibility scan + keyboard/touch/focus/manual | G06/G09 |
+| verify:text-fit, verify:overflow | real browser responsive and translation layout | G06 |
+| verify:bundle, verify:home-lazy | bundle split, initial transfer and deferred sections | G07 |
+| verify:hydration, verify:nav | SSR/hydration, locale/deep link/navigation, no console warnings | G01/G05/G06/G09 |
+| verify:crash | failure isolation, upstream invalid/timeout, recovery | G04/G09 |
+
+Also inventory V1 `seo:audit`, `validate:symbols`, sitemap/static generators and all financial conformance/differential tests. Compare each script's actual assertion, not just name; list retained, rewritten or approved inapplicable assertion with test ID and evidence. Do not mark equivalent before implemented/executed. These scripts are legacy checks, not a claim they pass today.
+
+## 4. Evidence register and required Phase 0 deliverables
+
+Use [TASK-TEMPLATES](TASK-TEMPLATES.md) and maintain a single traceable register. Suggested owner-approved private location `docs/migration/evidence/P0/` for sanitized manifests/reports; large raw artifacts stay in an approved local/private CI location and are referenced by path/hash. No credentials, private portfolio data, unlicensed payloads or enormous binaries. No empty placeholders marked verified. Artifact names below are proposed, not existing files.
+
+| Artifact | Required content | Acceptance |
+|---|---|---|
+| environment | repo/branch/SHA, tool/versions, permissions, install/build scope, commands | repeatable, gaps explicit |
+| requirements | every F ID expanded to interactions/edge cases, locale/route/source refs | all in-scope features mapped, unknowns linked to decisions |
+| url-manifest | source V1 exact URLs, canonical/alternates/status/indexability, target/redirect, source SHA | exact set diff, no silent loss; 1,370 locs at pinned sitemap, 685 each locale; compare confirmed production baseline separately |
+| financial-dictionary | every consumed/derived/exported field, source, unit/scale/precision, timestamps, null/stale/adjustment, independent expected value | source evidence, no guessed semantics, unresolved fields BLOCKED |
+| api-contracts | methods, params, response/status, validation/cache/failure/rights/consumer mapping | each endpoint documented and test scenario mapped |
+| storage-contracts | key/version/schema/units, migration/rollback, denied/corrupt storage | no lost user data; explicit migration fixture/test plan |
+| component-and-style-inventory | actual V2 components/tokens/stories/variants; V1 behavior; reuse/adapt/new and semantic tags | no duplicate library, both themes/locales, font decision open |
+| verification-map | existing scripts/tests and all 18 legacy checks mapped to V2 assertions; risk/gate/test IDs | no dropped checks, exact baseline outputs or blockers |
+| tool-and-role-inventory | installed runtime discovery, relevant MCP/skills/plugins, permission/role smoke | actual results or safe fallback, not an installation claim |
+| baseline-results | V1/V2 commands + exit/test counts, raw HTML and browser/performance evidence if authorized, environment/fixture refs | no unrun check called PASS, no fabricated field metrics |
+| decision-log | missing provider/data/hosting/tool/font facts; owner questions and impact | only affected scope blocked, no decision inferred |
+| gate-and-review-report | G00–G10 applicability, P0 evidence, independent findings, blockers/next scope | SHA-bound, reviewer separate, owner GO/NO-GO |
+
+## 5. Decision gate
+
+P0 discovery report completion means inventory and evidence records exist, gaps/questions and actual statuses are explicit. It is not P0 implementation readiness. GO to P1 requires independent Codex/Claude review of actual records, approved P1 scope, available required tools/environment, resolved material decisions for that scope (including D01-F before font selection), verified prerequisites or owner-approved noncritical scope exclusions; never permit known wrong data or failed mandatory gates. Later-phase unknowns may remain open and block only dependent tasks, not unrelated safe work. Do not start affected P2/P3 implementation without verified provider/field/precision contracts and fixture strategy. Full release requires all applicable release gates and actual tests, not a completed document. If required evidence cannot run, report BLOCKED/NOT RUN, ask for access/approval and stop affected work. Use [automation plan](AUTOMATION-PLAN.md) to build enforcement early once authorized.
+
+No product source, CI, dependencies, deployment, permission or actual tool installation is changed by this runbook.

@@ -13,6 +13,8 @@ Read [migration handbook](docs/migration/README.md), [PRODUCT](PRODUCT.md), [DES
 
 ## Mandatory task contract and roles
 
+**Start here:** [Phase 0 readiness and execution protocol](docs/engineering/PHASE-0-READINESS.md). Before delegation, verify effective instructions (including user/global or nested overrides), actual tool permissions and loaded role IDs; do not assume a file was automatically loaded. If the instruction context is compacted or the session resumes, reread this entrypoint and the current evidence/decision/task record before editing. Load canonical core rules and task-relevant specialist contracts, not every unrelated file for every small task. The [automation enforcement plan](docs/engineering/AUTOMATION-PLAN.md) distinguishes existing checks from proposed checks; never claim an unimplemented CI gate runs.
+
 Before any product task, explicitly read [Operating standard](docs/engineering/OPERATING-STANDARD.md), [Role catalog](docs/engineering/ROLE-CATALOG.md), [Tooling policy](docs/engineering/TOOLING.md), [Quality gates](docs/engineering/QUALITY-GATES.md) and the affected domain contracts. Every agent, including spawned agents, must read them; do not assume parent context or native skill auto-loading. `AGENTS.md` is the single shared entrypoint; native agent files are thin role adapters, not separate rules. SEO is the highest acquisition priority; financial correctness, data provenance, stability, security/privacy, feature parity, accessibility and reliability are hard release constraints, never traded for traffic or a green score. A known incorrect number or unverified material input blocks affected calculation/publication and release. V1 is a behavior baseline, not independent proof of correctness. No invented values, units, formulas, provider semantics, test results or user decisions. When materially incomplete/conflicting, give an evidence-backed question to the owner and stop the affected implementation; subagents relay questions to the orchestrator. Do not wait on unrelated read-only work.
 
 Assign named roles and a single writer for each file scope; reviewer independent, no edits. Discover available MCPs/skills/plugins at task start, use appropriate approved tools, record version/source/result and fallback; never install/enable/escalate permissions or send private source/secrets without approval. UI must reuse the same V2 tokens, primitives, finance views and localized content; no parallel component library. Follow [UI/UX contract](docs/design/UX-QUALITY.md), [financial data contract](docs/business-rules/DATA-INTEGRITY.md), [SEO trust contract](docs/seo/CONTENT-TRUST.md), [server reliability contract](docs/architecture/SERVER-RELIABILITY.md) and [verification protocol](docs/engineering/VERIFICATION.md). Every task has traceable requirements, acceptance, tests, evidence, review and stop conditions. Role adapters cannot override these rules. No merge, release or mandatory gate waiver for incorrect financial results, critical security, lost user data, broken core functions or critical indexability defects.
@@ -36,7 +38,7 @@ Act as a senior engineer responsible for the change from requirements through ve
 
 ## Commands
 
-Use the Node LTS version in `.nvmrc` and the pnpm version in `package.json`. The README documents how to install both.
+Use the exact Node version in `.nvmrc` and pnpm version in `package.json`; verify actual versions. Do not assume LTS status or silently upgrade either. The README documents how to install both.
 
 | Task | Command |
 | --- | --- |

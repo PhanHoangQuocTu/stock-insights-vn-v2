@@ -9,3 +9,5 @@
 - Copy existing V2 patterns, not demo product content. Follow BigNumber guidance and financial differential tests. Reuse semantic components/tokens, no broad use client.
 - Verify in real browser when available, both locales, appropriate states/viewports; stop servers started. Run applicable full definition of done, report actual results and unrun checks. Use independent Codex review on a separate worktree/branch. Reviewer read-only; never claim a phase complete on red/unrun gates.
 - Only commit/push when owner explicitly authorizes; no Co-Authored-By trailers or AI attribution.
+
+Before delegating, complete [Phase 0 readiness](docs/engineering/PHASE-0-READINESS.md) role and instruction discovery. A role marked plan/read-only is not a guarantee of isolation: do not run read-only reviewers with parent modes that override their restrictions. Confirm effective tool/network/MCP permissions and separate workspace; do not use bypass permissions. After compaction/resume reload current task, decisions and shared rules before action.

@@ -16,6 +16,10 @@ Gate status: PASS / FAIL / BLOCKED / NOT RUN / N/A. N/A requires a specific reas
 | G09 Regression/dev | actual pnpm verify, relevant tests, coverage risk, Storybook, E2E, production build, CI and browser console | QA engineer + independent reviewer | all mandatory pass, no unapproved skipped tests/warnings/errors; no test weakening |
 | G10 Release/reliability | staging, rollout/rollback, previous deploy and storage compatibility, production-mode smoke, monitoring | release engineer + owner | owner go/no-go, no unrun mandatory gate; rollback and monitoring ready |
 
+## Gate applicability and enforcement
+
+A specification is not an executable gate. See [automation plan](AUTOMATION-PLAN.md) for current CI vs proposed enforcement and [Phase 0 readiness](PHASE-0-READINESS.md) for prerequisites. Discovery can end with a truthful BLOCKED report; implementation GO requires applicable prerequisite gates/decisions, and release GO requires all applicable release gates. Do not mark future runtime checks PASS just because docs or proposed tests exist. Field CWV requires observed traffic and is distinct from the pre-release lab gate; no field data means record the limitation and monitoring obligation, not fabricate a value. A hard failed release gate remains NO-GO. For changes spanning phases, require risk-specific checks early, not only at P8/P9.
+
 ## Risk classes (combine checks, do not choose only one)
 
 - DOC: docs/instructions/roles → G00; validate local links, role ID mapping and syntax/discovery as applicable.
