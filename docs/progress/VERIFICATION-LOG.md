@@ -49,3 +49,13 @@ Owner local results are reported evidence; checkpoint author did not re-execute 
 
 Next verification: review this checkpoint PR diff, pinned vendored blobs and actual CI; independent sequential review, owner merge authorization and local reconciliation pending. Before local work confirm inactive outgoing runtime, actual HEAD/diff/ownership, mount and effective selected-runtime scope. Product gates remain NOT RUN/BLOCKED; no phase promotion.
 
+
+## Verified PR #4 and P0 URL evidence — 2026-12-14
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-025 | MR-03; PR #4 head 01af5f7c74381c7c50e9a25b4ac4c6713a6a804c | [PR CI 49251194984](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49251194984) success, quality/builds and Docker jobs success; frozen install, verify, coverage, Storybook success; static review 10 docs paths, 51 relative destinations, previous evidence rows retained, exact vendored upstream blobs. Owner delegated merge; merged at dec73aaa356e9ab65b380d0bb7890fccceb3f9c0, tree 1532ee9ea4f7270c8b7fbca77c075389605ec0f8 unchanged from reviewed PR; [main CI 49251768791](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49251768791) completed success at exact merge SHA. V1 pin unchanged. | PASS scoped documentation and CI; not independent remediation/product review. |
+| VFY-026 | P0/G05; V1 0119642e3c4da48b7f4e1b81aa97252e3e4db06d | [Static manifest](../migration/evidence/P0/url-manifest.md): 1370 unique URLs, 685 pairs, exact source/rewrite set equality, 4110 alternate entries match, 15 historic removed symbols excluded; PIT missing name, BCG/PIT/VE8 missing floor. | PASS pinned static evidence; product HTTP/HTML, production/index baseline and independent review NOT RUN/BLOCKED. |
+| VFY-027 | MR-04; V2 dec73aaa356e9ab65b380d0bb7890fccceb3f9c0 | .nvmrc 26.14.0, packageManager pnpm@12.25.1, CI uses pins and Docker defaults aligned; PR/main CI completed success. | PASS static pin alignment and observed CI; exact runner/local version output not independently measured; local MR-04 incomplete. |
+
+Scoped PR delegation recorded in [decisions](../migration/DECISIONS.md); no mandatory product gate or independent review waived.
