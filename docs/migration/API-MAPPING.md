@@ -13,8 +13,8 @@ Initial map uses actual V1 handler filenames. Keep existing same-origin /api pat
 | api/news-proxy.ts | app/api/news-proxy/route.ts | news | source whitelist, paging, validation, sanitized URLs |
 | api/technical-signals.ts | app/api/technical-signals/route.ts | technical-signals | upstream contract, interpretation and absence |
 | api/stock-analysis.ts | app/api/stock-analysis/route.ts | aiReport | server-only credentials, limits, structured output, failure fallback |
-| supabase/functions/stock-ai-report | decision D05 | aiReport | full contract and compatibility audit; do not remove until approved |
-| supabase/functions/mcp | decision D06 | integration | verify consumers, scope and authentication; no removal without approval |
+| supabase/functions/stock-ai-report | existing V2-target `/api/stock-analysis` BFF; D05 | aiReport | Lovable Gateway/edge transport excluded (D15); preserve verified user-facing report schema, factual inputs, validation and fallback, reconcile direct and cloud contracts; no Lovable dependency |
+| supabase/functions/mcp | no Lovable-generated port; decision D06 | integration | inventory external consumers and four tool contracts; independent compatible replacement only if owner confirms; no V1 endpoint shutdown |
 
 Verified from price-proxy.ts: V1 uses D/W/M plus 1/5/15/30/60 intraday resolutions, 60s daily vs 15s intraday in-process TTL, 60-second bucket; preserve unless measured and approved. Exchange handler uses a 22s budget within existing 30s deployment limit and ETag; inspect full loader. Upstream helper has timeout, dedup, retry, failure TTL, limited concurrency; preserve semantics not necessarily implementation. Validate duplicates, symbols, bounds, exchange, resolution, content types and body lengths; abort on deadline, honor upstream quota/Retry-After, bounded retries for idempotent operations, normalize errors without leaking internals. Invalid input 4xx; upstream failure distinguish 502/503/504 per contract; don't return fake successful zero data.
 

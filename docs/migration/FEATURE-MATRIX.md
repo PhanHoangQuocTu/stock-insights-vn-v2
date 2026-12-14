@@ -26,7 +26,9 @@ All rows initially INVENTORIED, not VERIFIED. Route prefix is /{vi|en}; index st
 | F18 | Donate /donate | Donate | yes | verified details, copy controls, no fabricated payment info |
 | F19 | layout, localization, mobile navigation | layouts | n/a | route/deep-link/locale, keyboard skip, search, footer, legal links, 404 |
 | F20 | GA4, consent, AdSense, ads.txt, verification | shared integrations | n/a | same approved consent, event dedup, no leakage, performance |
-| F21 | service worker/manifest, MCP | platform integrations | n/a | inventory scope, owner decision D05/D06; preserve or approved exception |
+| F21 | service worker/manifest, MCP | platform integrations | n/a | PWA/service worker and storage compatibility under D06; Lovable-generated MCP transport excluded by D15, independent external tool contract scope pending D06; no V1 shutdown or silent consumer break |
 | F22 | Upstream proxy, cache, errors | server/API | n/a | same contract and observable behavior across dev/production |
 
 Each row requires V1 expected behavior, fixture SHA, V2 test IDs, screenshots/DOM evidence when applicable, independent reviewer and status. Any defect in V1: separate issue and owner-approved behavior change, not hidden in migration. Verify finer subfeatures (e.g. P&L rounding and CSV schema) against code; this table is not exhaustive proof.
+
+D14/D15: feature parity measures verified user-visible behavior and approved external contracts, not duplication of Vite or Lovable infrastructure. Excluded implementation artifacts are not missing product features; any removal of an actual user-facing capability or external contract requires separate explicit scope decision. See [legacy exclusions](LEGACY-EXCLUSIONS.md) and [dynamic SEO](../seo/DYNAMIC-SEO-ARCHITECTURE.md). F09 AI report remains mandatory via non-Lovable server BFF; do not replace missing configuration with fake analysis.
