@@ -5,7 +5,11 @@ Claude Code reads `CLAUDE.md`, which imports this file. Put shared instructions 
 
 ## What this repo is
 
-A reusable **Next.js 16 frontend boilerplate**: App Router, React 19, TypeScript 7 (strict), Tailwind v4, shadcn/ui, next-intl (`en`, `vi`), TanStack Query, Zustand, Storybook, Vitest, Docker, CI. It has no product features. `src/modules/Health` and `src/api/posts` are examples to copy, not code to extend.
+StockFlow Vietnam V2 migration target built on the existing **Next.js 16 frontend boilerplate**: App Router, React 19, strict TypeScript, Tailwind v4, shadcn/ui, next-intl (`en`, `vi`), TanStack Query, Zustand, Storybook, Vitest, Docker, CI. The code is still a boilerplate at the documentation baseline. `src/modules/Health` and `src/api/posts` are patterns, not product features.
+
+## Migration rules — mandatory
+
+Read [migration handbook](docs/migration/README.md), [PRODUCT](PRODUCT.md), [DESIGN](DESIGN.md), [SECURITY](SECURITY.md), [decision register](docs/migration/DECISIONS.md) and relevant linked contracts before work. Owner priority: SEO-first with mandatory feature parity, financial accuracy and production reliability. V1 pinned source defines existing behavior; V2 defines engineering conventions. No guessing; ask before implementing materially unclear requirements. Keep V1 read-only. No silent feature removal, formula change, new external service, dependency or irreversible data change. Respect approved scope and phase; Phase 0 is discovery/documentation only. Reuse V2 components/variants/tokens; follow semantic HTML contract and small client islands. Browser uses same-origin BFF, server calls shared server-only service directly. Preserve locale-prefixed existing public URLs and real status/canonical/hreflang. Distinguish target from implemented behavior; never claim unrun gates passed. Follow independent Claude/Codex workflow and record evidence. Where existing boilerplate rules describe the current demo rather than the migration target, follow the approved migration contracts; do not change source until phase authorized.
 
 ## Agent workflow
 
@@ -21,7 +25,7 @@ Act as a senior engineer responsible for the change from requirements through ve
 - Read [DESIGN.md](DESIGN.md). Reuse the tokens in `src/styles/globals.css`, the layout utilities and the existing component variants. Use viewport breakpoints for page layout and container queries when a component depends on its slot width.
 - Keep the CSS responsible for layout and input density. Reuse `useMediaQuery` when behavior needs a media query. Use existing shared constants, enums and types when they express the same domain concept. Keep single-use values local.
 - Build from the smallest viewport. Check long translations, keyboard focus, touch input, reduced motion and valid loading, empty, error and disabled states for the affected surface.
-- Verify changed UI in a browser at 320 or 375 CSS px, 768 CSS px and 1440 CSS px. Include landscape for overlays and drag controls. Check both themes and locales where relevant. Use Storybook's viewport presets for isolated components and preserve a resizable story for layout regressions.
+- Verify changed UI in a browser at 320 or 375 CSS px, 390 CSS px, 768 CSS px and 1440 CSS px. Include landscape for overlays and drag controls. Check supported product themes and both locales; theme scope requires D01 approval. Use Storybook's viewport presets for isolated components and preserve a resizable story for layout regressions.
 - Inspect rendered fit, controls and console. Verify that only intended regions scroll and that dialogs remain dismissible. Name the tested browser, viewports and states, and report any coverage gaps.
 
 ## Commands
@@ -93,7 +97,7 @@ src/proxy.ts        next-intl locale negotiation (Next 16 renamed middleware.ts 
 
 ## API layer
 
-- The browser never calls the real backend. Browser code uses `getApiRequestClient()` (BFF at `/api/*`); server code uses the direct `request` client. The real URL is `NEXT_PUBLIC_API_URL`.
+- The browser never calls upstream directly. Browser code uses the BFF at `/api/*`. The current demo has `getApiRequestClient()` and a direct `request` client; product Server Components and Route Handlers share server-only services. `NEXT_PUBLIC_API_URL` is the demo setting, not a place for credentials. See migration API mapping.
 - New domain: `src/api/<domain>/{keys,requests,queries,mutations,type,index}.ts` plus a mirroring Route Handler `src/app/api/<domain>/route.ts`. Copy `src/api/posts`.
 - Validate parameters and bodies in Route Handlers, check authorization where protected data is accessed, and forward only the headers required by the upstream contract. Use `src/proxy.ts` for locale negotiation and lightweight request routing. Keep upstream calls and authorization in the relevant Route Handler or server code.
 - `/proxy/posts` is a read-only alias for the bundled demo. The README lists the posts files and JSONPlaceholder configuration to remove or replace when adopting this boilerplate.
@@ -103,7 +107,7 @@ src/proxy.ts        next-intl locale negotiation (Next 16 renamed middleware.ts 
 ## SEO
 
 - Every page exports `generateMetadata` that returns `buildMetadata({ locale, path, title, description, noIndex? })` from `src/lib/seo.ts`. Do not hand-write `openGraph` or `alternates`: Next replaces nested objects, so partial ones lose data.
-- Indexable pages must be added to `INDEXABLE_ROUTES` in `src/constants/routes.ts` (feeds `sitemap.ts`). Operational or private pages pass `noIndex: true`.
+- Indexable pages must be in the verified route manifest (currently `INDEXABLE_ROUTES` in `src/constants/routes.ts`; extend for dynamic product URLs). Operational or private pages pass `noIndex: true`.
 - Non-production environments are `noindex` automatically and publish an empty sitemap. Check that canonical URLs, reciprocal `hreflang` (including `x-default`), and sitemap entries agree in production. Use accurate content modification dates when they are available.
 - OG and Twitter image route handlers live in `src/app/opengraph-image/` and `src/app/twitter-image/`, outside `[locale]`. Verify share metadata and use JSON-LD where the page content supports it.
 
