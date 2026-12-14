@@ -87,3 +87,12 @@ Do not repair historical data or change storage/consent/financial rules without 
 | VFY-034 | P0 financial fields; V1 0119642e3c4da48b7f4e1b81aa97252e3e4db06d | [Financial dictionary](../migration/evidence/P0/financial-dictionary.md): observed stock x1000 scaling, index point handling and board metadata/derived fields; machine-compared handler and health code arrays exactly equal 19 unique codes, 16 unique scored metrics and three valuation fields; six-pillar source review. | PASS named source interpretation/set equality only; authoritative provider units/periods/rights, full technical indicator/portfolio dictionary and independent financial conformance NOT RUN/BLOCKED. |
 
 No provider egress, no changed financial rules or product code. Continue remaining P0 evidence; P1 NO-GO.
+
+## P0 financial-engine discovery — 2026-12-14
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-035 | P0 API and financial fields; PR #8 head 86da8f6327275fe67019c786f51ee3b6ec593f6a | [CI 49263806310](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49263806310) completed success, both jobs; six docs paths, 59 relative links and 42 V1/5 V2 pinned source destinations checked; merge 63f8c21df18fed537978e45e60542497ff1cac01, exact reviewed tree 29045a75760ef2000b8f66a1dde89af048afe7e5; V1 pin unchanged. Main CI not yet verified. | PASS scoped documentation/CI; no product certification. |
+| VFY-036 | P0 financial engine; V1 0119642e3c4da48b7f4e1b81aa97252e3e4db06d | [Financial engine](../migration/evidence/P0/financial-engine.md): 19 unique technical indicator names extracted from catalogue, 60 fixture root rows counted; canonical recommendation, scoring, decimal, trade-plan, backtest, money-flow and selected test source reviewed. Synthetic integer arithmetic using V1 hardcoded rates: gross gain 200000 VND, backtest-style net 196000, portfolio-style net 195500, difference 500. | PASS named static inventory and synthetic arithmetic; TypeScript execution, independent oracle, current exchange/tax/provider semantics and rights, helper completeness and financial gates NOT RUN/BLOCKED. No financial policy changed. |
+
+Continue P0 discovery; independent review and all required owner decisions remain applicable. P1 NO-GO.
