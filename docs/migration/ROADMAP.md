@@ -1,0 +1,28 @@
+# Execution roadmap and acceptance
+
+Status: migration specification; product implementation not started. Baselines: V1 `0119642e3c4da48b7f4e1b81aa97252e3e4db06d`, V2 `54bd40459e6d060cdc76ddc65f9483d547e752c2`. See [decision register](../migration/DECISIONS.md) for unresolved items.
+
+Each phase has a single writer, independent reviewer, branch/worktree, evidence bundle and owner approval for material unknowns. Do not proceed through blocked dependency. SEO checks start now, not at the end.
+
+| Phase | Deliverable | Exit condition |
+|---|---|---|
+| P0 | Full source audit, baseline tests, route/API/storage/component manifests, owner decision register, Search Console baseline if accessible | matrices expanded to interaction/field/URL/component level with evidence, tool and role discovery, baseline checks and owner questions; no product changes |
+| P1 | Product foundation: Light/Dark/System and evolved green brand (D01), tokens, layout, font evaluation then owner-approved selection (D01-F), semantic components, locale/URL/metadata and shared dynamic SEO/registry foundation (D14) | Storybook & a11y in both themes, System preference/SSR checks, font decision evidence, locale/canonical/registry tests, dynamic-route proof of concept and no new unapproved branding |
+| P2 | Server services/BFF, providers, validation, cache/freshness and security | API parity/failure/ETag tests, secret isolation, measured budget |
+| P3 | Engine migration with fixtures/oracle | financial differential, cross-surface invariants |
+| P4 | Home, Market, StockDetail, Sectors | core feature parity, server HTML/SEO, performance and responsive verification |
+| P5 | Glossary, Guide, About, Legal, Donate | content and URL parity, internal links, static render, schema |
+| P6 | Portfolio, Watchlist, Alerts, Compare | local migration, data retention and regression, noindex |
+| P7 | AI via non-Lovable BFF, analytics, consent, ads, independent approved integrations | D05/D06 contracts, no-key/quota fallback, Lovable independence audit (D15), privacy and performance |
+| P8 | independent full parity/security/a11y review | all mandatory gates pass; no P0/P1 or incorrect financial result; only approved noncritical residual risk/scope exception |
+| P9 | SEO/performance final gate | full manifest crawl, CWV/lab baseline, no critical SEO defects |
+| P10 | staging and production cutover rehearsal/release | owner go/no-go, rollback verified |
+| P11 | post-release monitoring | record search and reliability deltas; triage regressions |
+
+Current status: documentation specification created; P0 audit not complete and no runtime/build or deployment verified. Do not mark P0 complete merely because these files exist. Start with [Claude kickoff](../engineering/CLAUDE-KICKOFF.md).
+
+All phases use [OPERATING-STANDARD](../engineering/OPERATING-STANDARD.md), [ROLE-CATALOG](../engineering/ROLE-CATALOG.md), [QUALITY-GATES](../engineering/QUALITY-GATES.md) and [TASK-TEMPLATES](../engineering/TASK-TEMPLATES.md). P0 must record actual CLI/tool/adapter availability, independent financial reference and field-level dictionary, verified command inventory, baseline evidence or explicit blockers. P0 documents alone are not a pass. Unresolved material decision blocks the affected work; do not start P1 or later until owner approves phase scope and required readiness.
+
+Use [Phase 0 readiness](../engineering/PHASE-0-READINESS.md) for executable preflight, required evidence artifacts, legacy-check mapping and phase-specific exit conditions. Use [automation plan](../engineering/AUTOMATION-PLAN.md) to design fail-closed verification before migrating dependent features. The completed discovery report may contain explicit blockers; that does not grant implementation readiness or release approval. Unrelated approved work may proceed only when its own prerequisites are met. Do not wait until final release to introduce parity, data, SEO and component checks.
+
+D14/D15 acceptance begins in P0/P1: inventory V1 workarounds and Lovable coupling, inspect current local feature work before any refactor, validate the shared entity registry and metadata on representative real known routes and invalid routes with production-mode HTML/status, measure build/cache behavior, and preserve behavioral assertions. Full 1,370-URL baseline parity at P9 is an exact-set check, not manual source generation. No copying platform integrations into V2. No blanket cache toggle or dependency removal from the boilerplate without evidence; independent service decisions remain open.

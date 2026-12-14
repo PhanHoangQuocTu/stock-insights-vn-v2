@@ -1,0 +1,16 @@
+# Financial domain invariants
+
+Status: migration specification; product implementation not started. Baselines: V1 `0119642e3c4da48b7f4e1b81aa97252e3e4db06d`, V2 `54bd40459e6d060cdc76ddc65f9483d547e752c2`. See [decision register](../migration/DECISIONS.md) for unresolved items.
+
+Read V1 dev skill, src/lib/calc.ts, stockAnalytics.ts, financialHealth.ts, tradePlan.ts, tickSize.ts, backtest.ts, moneyFlow.ts, src/api/stock/recommendation.ts and all associated tests at the pinned SHA.
+
+1. One canonical recommendationFor() path across board, detail, watchlist, compare and Home. Engine owns math, analysisWindow() owns inputs. Compare identical snapshot, symbol, timeframe and algorithm version; disclose when data snapshots differ. Preserve 90 bars / 180-day lookback; no silent parameter changes.
+2. 19 indicators, weighted regime-aware verdict, confidence/evidence, ATR plan and six-pillar financial health must match V1 on baseline fixtures. Test independent reference/indicators.ts and realBars.fixture.json including BED, flat/untraded, warm-up, zero volume, missing/NaN/null ratios, empty and short windows. Neutral bounded oscillator behavior when no movement; verify precise behavior per indicator.
+3. Money boundary: cost, P&L, allocation, prices, stop/target, R:R, percentages via deliberate decimal helpers. Use existing V2 BigNumber only after differential verification against V1 decimal helpers; decimal strings, explicit rounding, no global configuration mutation. Do not put heavyweight decimal in per-bar inner loops without proof. Preserve VN tick size and unit normalization (VND vs thousands of VND), timezone and display conventions. Do not mix formatted strings with raw values.
+4. Signal internal Vietnamese codes are not localized display; use typed translation keys. Domain output locale-neutral key/params. Recommendation is informational; disclaimer, as-of, source, confidence limitations visible.
+5. AI narratives cannot override facts or verdict; validate structured response, grounded context, quota/no-key fallback, no prompt injection from external news, no user secrets. Preserve V1 report behavior or approved changes.
+6. No fabricated data, zero-as-missing, silent fallback to different timeframe, or hiding insufficient history. Cross-surface comparisons and independent oracle mandatory.
+
+Differential harness: pin V1 implementation/fixtures, record inputs, seed and outputs, compare V2 against V1 plus independent oracle. Exact equality for codes, statuses, rounded money and discrete tick levels; tolerance for float indicators must be justified, documented and approved before altering checks. Thousands of deterministic randomized series for behavior-preserving refactor; include portfolio edge cases and market hours. Known V1 bugs become separate owner-reviewed fixes, not exceptions silently absorbed into parity.
+
+Mandatory companion: [DATA-INTEGRITY](DATA-INTEGRITY.md) supplies field-level provenance, units/scales, timestamps/adjustment, normalization, failure policy and independent accuracy acceptance. Do not migrate known incorrect V1 behavior as verified; owner decision D10 or D08 and independent evidence are required before resolving conflicting input. Exact money and discrete results are release constraints, not optional quality targets.
