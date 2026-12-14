@@ -68,3 +68,12 @@ Scoped PR delegation recorded in [decisions](../migration/DECISIONS.md); no mand
 | VFY-029 | P0 verification mapping; V1 0119642e3c4da48b7f4e1b81aa97252e3e4db06d | [Verification map](../migration/evidence/P0/verification-map.md): package manifest and principal assertion/exit excerpts of 18/18 specialized scripts inspected, immutable source blobs recorded; mapped checks and limitations to V2 risk gates. Semantic survey does not fail on findings, hydration preview skips stock H1, feature numeric filter checks P/E only against captured data. | PASS entrypoint/major assertion-group inventory; full helper/control-flow review and actual tests NOT RUN; product gates BLOCKED/NOT RUN. No independent product sign-off. |
 
 Continue safe P0 source inventory without repeating completed samples. Read full referenced source/fixtures before implementing replacement tests. No phase promotion.
+
+## P0 personal-data contract review — 2026-12-14
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-030 | P0 verification map; PR #6 head a522c1620a5a397eeca2f3704e28a01a3f8e0af2 | [CI 49254060615](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49254060615) completed success; 18/18 specialized script names and source blobs, 41 relative destinations checked; five docs paths. Merged at 517d08fff42bfac7007e62111453e97f8369cb98, tree ee0b5771ffa1e1da04278ed33500f6fd595d6861 identical to reviewed PR; V1 pin unchanged. [Previous main CI 49253795626](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49253795626) success at PR #5 merge. | PASS scoped docs and CI; current main CI separately verify; product verification and independent review remain pending. |
+| VFY-031 | P0 storage discovery; V1 0119642e3c4da48b7f4e1b81aa97252e3e4db06d | [Storage contracts](../migration/evidence/P0/storage-contracts.md): direct source review of six centralized personal keys, three identified preferences, CSV and old service worker. Eight static risk hypotheses S01–S08, including legacy resurrection, malformed rows, oversell clamp, stale price state, history validation, watchlist refresh and alert dedup/freshness. | PASS named source inventory; runtime reproduction, full key enumeration, data migration/rollback decisions and all product gates NOT RUN/BLOCKED. No real holdings accessed. |
+
+Do not repair historical data or change storage/consent/financial rules without applicable approval and fixture evidence.
