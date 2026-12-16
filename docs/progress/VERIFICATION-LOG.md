@@ -126,3 +126,13 @@ Next: deep storage migration review, scoped read-only; do not repeat passing bas
 | VFY-045 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs checkpoint and 19 proposed fixtures, self-review/CI/conditional merge, continue provider semantics and financial data verification; IndexedDB evaluation only. | APPROVED for docs and next read-only task; no dependency/storage implementation, consumer/provider/financial policy closure, live requests or phase promotion. |
 
 Next: P0 provider semantics/rights, financial data verification and unresolved oracle evidence in a safe scoped read-only session; P1 NO-GO.
+
+## P0 provider semantics and financial data checkpoint — 2026-12-16
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-046 | PR #12 merge/main 6947b0a34954818993d12a79fe9dbbae5dcb81ad | [Main CI 49741682603](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49741682603) completed success at exact commit, both Quality and builds and Docker image; remote V1/V2 main refs identical to pins, owner terminal fast-forward and clean trees. | PASS scoped base CI/pin alignment; not product certification. |
+| VFY-047 | P0 provider semantics; V1 pinned 0119642, V2 6947b0a34954818993d12a79fe9dbbae5dcb81ad | [provider semantics and financial data verification](../migration/evidence/P0/provider-semantics-and-financial-data.md): local read-only report, nine files/520 sampled lines reported matched pinned blobs; provider/field lineage, 19 codes/16 scored metrics/six pillars, FSD-01–FSD-12; reviewer separately sampled V1 stock parser/fingerprint/board loader, ratio selector/reducer/engine, MCP quote, Backtest/Perspective/Detail/Compare/AI and ran standard-library synthetic arithmetic for FSD-01/02/04/07/08/09/12, exit 0. | PASS selected static source corroboration and synthetic arithmetic; broad inventory not independently reproduced, authoritative provider definitions/rights absent, all application fixture execution and independent product gates NOT RUN/BLOCKED. |
+| VFY-048 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): documentation PR, FSD-01–FSD-12, self-review/CI/conditional merge, next read-only Independent Financial Oracle & Verification Architecture; provider/unit/rights/methodology decisions remain open. | APPROVED docs only; no provider requests, policy/financial change, implementation, dependency, gate waiver or Phase 1. |
+
+Next: P0 independent financial oracle and verification architecture; no product implementation. P1 NO-GO.
