@@ -24,6 +24,9 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 10. [Documentation review and remediation](DOCUMENTATION-REVIEW.md).
 11. [P0 server reliability, caching and performance evidence](evidence/P0/server-reliability-caching-performance-deep-review.md) (source observations and proposed fixtures; no product gate pass).
 
+12. [P0 font, design system and accessibility evidence](evidence/P0/font-design-system-accessibility-deep-review.md) (static observations, proposed fixtures; no product acceptance).
+13. [P0 security, privacy and deployment readiness evidence](evidence/P0/security-privacy-deployment-readiness.md) (sanitized source and proposed boundary checks; no product gate pass).
+
 ## Precedence
 
 Owner-confirmed scope and decisions, mandatory correctness/security/privacy constraints, AGENTS.md and linked shared contracts govern all agents. Domain contracts refine general rules. Existing V2 conventions apply unless an approved migration decision explicitly supersedes them. Examples and external tools are advisory. If rules conflict or a material fact is missing, stop the affected work and ask; an owner exception cannot turn known incorrect data or a critical failed gate into a passing result. V1 defines existing behavior, not V2 structure. Unknown or contradictory facts require owner clarification before affected implementation; unrelated discovery can continue. Do not silently interpret a proposal as approved implementation.
