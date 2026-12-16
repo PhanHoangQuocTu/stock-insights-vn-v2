@@ -60,3 +60,7 @@ Pinned [package.json](https://github.com/PhanHoangQuocTu/stock-insights-vn/blob/
 ## Proposed provider/financial fixture extension — 2026-12-16
 
 [Provider semantics and financial data verification](provider-semantics-and-financial-data.md) defines FSD-01–FSD-12 (all application fixtures NOT RUN), supplementing A01–A09, C2–C4, L01–L06 and S01–S08/M01–M19. Map FSD-01/02/03/04/05 to quote/bar, units, ordering and freshness contracts; FSD-06/07 to ratios/Health/period selection; FSD-08/09 to corporate actions, liquidity and aggregations; FSD-10 to distinct C.I.P. and canonical signals; FSD-11 to same-snapshot cross-surface/revision invariants; FSD-12 to fee, cost, tick and settlement boundaries. Source-derived parity, independent synthetic arithmetic, authoritative evidence and actual executed tests remain separate. Do not infer authority from a fixture or CI green; D03/D04/D08/D09/D10/D12 and G03/G04 remain open/BLOCKED. Next: read-only independent oracle and verification architecture. No new fixture runner, dependency or execution implied.
+
+## Follow-up fixture traceability
+
+The [independent financial oracle and verification architecture](independent-financial-oracle-and-verification-architecture.md) records 57 proposed risk/fixture IDs across A/C/L/S/M/FSD families and maps them to existing gates and verification layers. Retain the 18-script V1 assertion map separately. Application fixtures and independent product review remain NOT RUN; no new runner or CI job is approved.
