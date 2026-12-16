@@ -186,3 +186,13 @@ Next: P0 Security, Privacy & Deployment Readiness. D01-F OPEN; G00 incomplete; P
 | VFY-063 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs PR retaining 87 and adding SPD-01–SPD-07, self-review, CI and conditional merge; next read-only Final Phase 0 Readiness & Decision Review. | APPROVED docs only; infrastructure/topology/security/consent/retention/provider/rollout/rollback decisions OPEN; no product changes or phase promotion. |
 
 Next: Final Phase 0 Readiness & Decision Review. G00 incomplete, independent review outstanding; P0 IN PROGRESS, P1 NO-GO.
+
+## Final Phase 0 readiness and decision review checkpoint — 2026-12-16
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-064 | PR #18 merge/main 2acb94841581af9c5f5293cd39959b4b508b28f6 | [Main CI 49782020721](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49782020721) success at exact SHA; Quality and builds and Docker image; remote refs match pins; PR-tested head and merge tree identical; owner terminal confirms clean sync. | PASS scoped baseline CI/ref and tree checks only. |
+| VFY-065 | Final P0 readiness and decision review; V1 pinned 0119642, V2 2acb94841581af9c5f5293cd39959b4b508b28f6 | [final Phase 0 readiness and decision review](../migration/evidence/P0/final-phase-0-readiness-and-decision-review.md): owner local source/permission/report checks attributed. Delivery self-review independently counted 22 canonical F rows, 94 distinct fixture definitions with gate mapping, 18 V1 command/path/blob SHA matches, 685 dated neutral paths and 1,370 unique sitemap locs/4,110 matching alternates, and 17 canonical role/paired adapter names. Compared original baseline to base: 110 docs/evidence/role/template paths, no product/dependency/build changes. | PASS scoped static identity/register/manifest/evidence checks. Native role smoke, effective host/MCP/writer containment, actual application fixtures, rendered/financial/provider/security/release acceptance and independent review NOT RUN/BLOCKED. |
+| VFY-066 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs-only consolidated review retaining 22 F, 94 IDs, 18 mappings, 1,370 URLs; self-review/CI/conditional merge; next distinct sequential read-only review. | APPROVED documentation only; all OPEN/PARTIAL decisions unchanged; P0 IN PROGRESS, P1 NO-GO. |
+
+Next: Phase 0 Independent Sequential Review. No discovery restart. Explicit scope-specific readiness and owner GO before implementation.
