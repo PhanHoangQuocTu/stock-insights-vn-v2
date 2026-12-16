@@ -61,6 +61,10 @@ Owner approved the P0 Server Reliability, Caching & Performance Deep Review docu
 
 Owner approved the P0 Font, Design System & Accessibility Deep Review documentation PR, retaining 80 earlier risk/fixture IDs plus FDA-01–FDA-07 (87 distinct proposed specifications), self-review, CI and conditional merge; next scoped read-only P0 Security, Privacy & Deployment Readiness. See [font/design/accessibility evidence](evidence/P0/font-design-system-accessibility-deep-review.md). D01-F remains OPEN. No final font pair, font asset, palette, typography token or performance budget approved. D01 theme/brand direction unchanged; D02–D12 open outside existing recorded scope; D11 partial, D13–D16 unchanged. No source, dependency, live request, test runner, deployment, product gate waiver or Phase 1.
 
+## Scoped security, privacy and deployment readiness discovery approval — 2026-12-16
+
+Owner approved the P0 Security, Privacy & Deployment Readiness documentation PR, keeping all 87 prior risk/fixture IDs plus SPD-01–SPD-07 (94 distinct proposed specifications), self-review, exact-head CI and conditional merge; next scoped read-only Final Phase 0 Readiness & Decision Review. See [security/privacy/deployment evidence](evidence/P0/security-privacy-deployment-readiness.md). No infrastructure, deployment topology, security policy, consent policy, data retention, provider, rollout or rollback strategy approved. D01-F OPEN, D02–D12 unresolved outside recorded approvals, D11 partial, D13–D16 unchanged. D07 includes confirming separate consent purposes/revocation, recipient/field inventory and owner-approved private security reporting process; D02/D09 require deployment and restoration evidence, not a preselected topology. No source/config/dependency/tool/permission changes, live request, deployment/rollback, product gate waiver or Phase 1.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |

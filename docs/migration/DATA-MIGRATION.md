@@ -32,3 +32,7 @@ See [deep review and M01–M19](evidence/P0/storage-migration-deep-review.md). T
 - Keep financial history, holdings, watchlists, alert thresholds, source snapshots and conflict records on-device. No SSR/BFF/analytics/crash reports/URLs/AI prompt transfer of these records. Use synthetic fixture values and isolated profiles; no actual user storage.
 
 Owner approved this documentation checkpoint and the fixture plan, not storage implementation, provider calls, deployment, dependencies, schema changes or Phase 1. S01–S08 are static findings, M01–M19 NOT RUN; D02/D03/D06/D07/D08/D09/D10/D11 remain open for their affected scope.
+
+## P0 privacy and restoration evidence — 2026-12-16
+
+See [security/privacy/deployment readiness](evidence/P0/security-privacy-deployment-readiness.md), SPD-03 and SPD-06. Retain existing S/M/L cases; use synthetic field/recipient markers and test the actual previous reader, worker and post-cutover edits/deletions before any writable rollout or rollback claim. Keep auth/tracking identifiers separate; verify authorized consent purposes, revocation, SDK/third-party isolation, export and retention/deletion independently. Historical GA4 behavior does not imply approved AdSense policy. No new storage mechanism, retention interval, tracking, rollout, migration implementation or rollback strategy approved.

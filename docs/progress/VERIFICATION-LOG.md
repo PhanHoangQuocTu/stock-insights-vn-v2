@@ -176,3 +176,13 @@ Next: P0 Font, Design System & Accessibility Deep Review. D01-F final selection 
 | VFY-060 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs PR keeping original 80 and FDA-01–FDA-07, self-review/CI/conditional merge, next read-only Security, Privacy & Deployment Readiness. | APPROVED docs only; D01-F OPEN, no final font pair/assets/palette/typography tokens/performance budgets, product change or phase promotion. |
 
 Next: P0 Security, Privacy & Deployment Readiness. D01-F OPEN; G00 incomplete; P1 NO-GO.
+
+## P0 security, privacy and deployment readiness checkpoint — 2026-12-16
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-061 | PR #17 merge/main 713982fa71b20d45ba2fc3f0bc4e50636c526af8 | [Main CI 49778141935](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49778141935) succeeded at exact base; Quality and builds and Docker image; remote refs identical to pins, owner terminal confirms local clean sync. | PASS scoped base CI/pin alignment; not product certification. |
+| VFY-062 | P0 security/privacy/deployment; V1 pinned 0119642, V2 713982fa71b20d45ba2fc3f0bc4e50636c526af8 | [security, privacy and deployment readiness](../migration/evidence/P0/security-privacy-deployment-readiness.md): local read-only report records 25 sampled graph/source lines and visible terminal scope; delivery self-review separately checked selected pinned ingress/egress, demo API/error, config, content, consent, worker, build/CI/Docker and staging/health source and reconciled 69/69 V1 and 59/59 V2 direct lockfile importer specifiers. Exact prior 57 + 17 + 6 + 7 IDs retained plus 7 SPD = 94. | PASS scoped static source, importer and set checks only. No local build/test rerun, dependency scans, actual privacy/security fixtures, live probes, incident/rollback, artifact/layer inspection or independent product review. Host/MCP/writer containment unverified. |
+| VFY-063 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs PR retaining 87 and adding SPD-01–SPD-07, self-review, CI and conditional merge; next read-only Final Phase 0 Readiness & Decision Review. | APPROVED docs only; infrastructure/topology/security/consent/retention/provider/rollout/rollback decisions OPEN; no product changes or phase promotion. |
+
+Next: Final Phase 0 Readiness & Decision Review. G00 incomplete, independent review outstanding; P0 IN PROGRESS, P1 NO-GO.
