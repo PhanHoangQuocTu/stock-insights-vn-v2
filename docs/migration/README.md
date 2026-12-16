@@ -22,6 +22,7 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 8. Mandatory every-task contracts: [Operating standard](../engineering/OPERATING-STANDARD.md), [Roles](../engineering/ROLE-CATALOG.md), [MCP/skills/plugins](../engineering/TOOLING.md), [Quality gates](../engineering/QUALITY-GATES.md), [Verification](../engineering/VERIFICATION.md), [Task and evidence templates](../engineering/TASK-TEMPLATES.md).
 9. Specialist contracts: [Data integrity](../business-rules/DATA-INTEGRITY.md), [SEO content and trust](../seo/CONTENT-TRUST.md), [UI/UX quality](../design/UX-QUALITY.md), [Font evaluation](../design/FONT-EVALUATION.md), [Server reliability](../architecture/SERVER-RELIABILITY.md).
 10. [Documentation review and remediation](DOCUMENTATION-REVIEW.md).
+11. [P0 server reliability, caching and performance evidence](evidence/P0/server-reliability-caching-performance-deep-review.md) (source observations and proposed fixtures; no product gate pass).
 
 ## Precedence
 
