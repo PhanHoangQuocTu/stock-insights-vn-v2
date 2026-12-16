@@ -4,7 +4,7 @@ Status: owner approved independent Next.js V2 without Lovable. Scope: do not mig
 
 ## 1. Grounded inventory
 
-Evidence from V1 pinned `0119642e3c4da48b7f4e1b81aa97252e3e4db06d`; tree and selected files inspected 2026-12-14. Full dependency/caller/config audit remains required. References are migration evidence, not a request to copy code.
+Evidence from V1 pinned `0119642e3c4da48b7f4e1b81aa97252e3e4db06d`; tree and selected files inspected 2026-12-14. Local Codex reported completed tracked dependency/caller/config discovery on 2026-12-16; see [legacy integration, AI contract and runtime evidence](evidence/P0/legacy-integrations.md) for selected independent source corroboration, remaining consumer/fixture scope and limitations. References are migration evidence, not a request to copy code.
 
 | V1 path / artifact | Verified coupling | V2 treatment |
 |---|---|---|
