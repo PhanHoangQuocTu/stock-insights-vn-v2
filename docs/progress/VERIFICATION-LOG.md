@@ -136,3 +136,13 @@ Next: P0 provider semantics/rights, financial data verification and unresolved o
 | VFY-048 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): documentation PR, FSD-01–FSD-12, self-review/CI/conditional merge, next read-only Independent Financial Oracle & Verification Architecture; provider/unit/rights/methodology decisions remain open. | APPROVED docs only; no provider requests, policy/financial change, implementation, dependency, gate waiver or Phase 1. |
 
 Next: P0 independent financial oracle and verification architecture; no product implementation. P1 NO-GO.
+
+## P0 independent financial oracle and verification architecture — 2026-12-16
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-049 | PR #13 merge/main be1f990f76515726bb6d66b03211f05959180d21 | [Main CI 49750437967](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49750437967) success at the exact base; both Quality and builds and Docker image success; remote V1/V2 match pins, owner terminal confirmed local sync. | PASS scoped base CI/pin alignment; not product certification. |
+| VFY-050 | P0 oracle architecture; V1 pinned 0119642, V2 be1f990f76515726bb6d66b03211f05959180d21 | [independent financial oracle and verification architecture](../migration/evidence/P0/independent-financial-oracle-and-verification-architecture.md): owner local read-only report records 2,545 V1 and 182 V2 sampled lines matched pinned source (six terminal blank samples excluded), 37 standalone synthetic checks, 19 indicators, 19 ratios/16 scored metrics/six pillars; delivery reviewer separately checked the complete unique 57-ID set, selected pinned sources and exact synthetic examples (grid, costs, partial sale, Health, confidence, drawdown, selected indicator vectors), exit 0. | PASS named ID/source/arithmetic samples only; full oracle review, authoritative provider/market definitions, all application fixtures, independent product review and gates NOT RUN/BLOCKED. |
+| VFY-051 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): documentation PR preserving all 57 IDs, self-review, CI and conditional merge, next scoped read-only SEO/SSR/dynamic routing review. | APPROVED docs only; methodology/provider semantics/fees/rounding/tick rules/tolerances remain open; no implementation or phase promotion. |
+
+Next: P0 SEO, SSR & Dynamic Routing Deep Review. G00 incomplete; P1 NO-GO.

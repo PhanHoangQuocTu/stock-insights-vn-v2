@@ -83,3 +83,7 @@ PASS for named 19/19 unique indicator extraction, 60 fixture rows, selected stat
 ## Provider semantics extension — 2026-12-16
 
 [Provider semantics and financial data verification](provider-semantics-and-financial-data.md) records FSD-01–FSD-12 as proposed cases, including independent arithmetic for whole-price versus raw quote rounding, modeled volume-unit multipliers, period/revision selection, six-pillar weighting and coverage, synthetic split, liquidity/sector aggregation, freshness, cross-surface consistency and the existing C3 fee counterexample. Distinguish source-derived parity from independently recomputed arithmetic and authoritative definitions. The source-observed board/backtest same-tail fingerprint may miss historical OHLV correction; prove invalidation with a deterministic future fixture. No choice of fees, tick rules, adjustment basis, formula, coverage threshold or tolerance is approved; app/financial fixture execution NOT RUN. Next scoped task: independent financial oracle and verification architecture discovery, not implementation.
+
+## Follow-up oracle checkpoint
+
+See [independent financial oracle and verification architecture](independent-financial-oracle-and-verification-architecture.md) for the per-indicator, recommendation, Health, trade-plan, portfolio and backtest candidate vectors, selected synthetic arithmetic and observed cross-band helper risk. This is supplemental source/synthetic evidence, not an authoritative or executable conformance result.

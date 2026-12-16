@@ -45,6 +45,10 @@ Owner explicitly approved the P0 deep storage migration documentation PR, update
 
 Owner explicitly approved the P0 Provider Semantics & Financial Data Verification documentation PR, FSD-01–FSD-12 proposed fixture inventory, self-review/CI and conditional merge to main, then scoped read-only P0 Independent Financial Oracle & Verification Architecture discovery. See [provider semantics and financial data verification](evidence/P0/provider-semantics-and-financial-data.md). No approval of provider access or selection, unit/scale/period/adjustment interpretation, data usage or redistribution rights, API or cache policy, fees/rounding, financial methodology/coverage, tolerance, dependency, production source or Phase 1. D03/D04/D08/D09/D10/D12 remain OPEN (D08 existing F14 approval only); D05/D06 dependencies remain OPEN. Source observations and synthetic arithmetic do not establish authoritative definitions, rights, actual app test results or financial gate clearance.
 
+## Scoped independent financial oracle discovery approval — 2026-12-16
+
+Owner approved the P0 Independent Financial Oracle & Verification Architecture documentation PR, keeping all 57 risk/fixture IDs, self-review/CI and conditional merge, followed by scoped read-only P0 SEO, SSR & Dynamic Routing Deep Review. See [oracle evidence](evidence/P0/independent-financial-oracle-and-verification-architecture.md). No approval of methodology, provider semantics, fees, rounding, tick rules, numerical tolerances, provider access/rights, new test runner, source changes, publication or Phase 1. D03/D04/D08/D09/D10/D12 remain open outside recorded approvals; independent product review remains mandatory.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |
