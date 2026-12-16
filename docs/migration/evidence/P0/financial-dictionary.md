@@ -59,3 +59,7 @@ Preserve observed behavior in pinned differential fixtures while independently r
 - Fixture-backed boundary validation, quote/bar quality, provider/derived field lineage, exact independent oracle, runtime comparisons, raw/no-JS and user-data regression. No market data fetch or field-semantic clearance in this checkpoint.
 
 PASS for static named field/scale observations and exact 19-code/16-metric extraction; provider semantics and whole dictionary incomplete; runtime/financial acceptance G03/G04 NOT RUN/BLOCKED, independent review pending. No P1/P3 promotion.
+
+## Extension — 2026-12-16
+
+[Provider semantics and financial data verification](provider-semantics-and-financial-data.md) expands the source-to-domain dictionary: stock/index/MCP scale and precision, volume and capitalization units, quote versus delivery freshness, ordered bar identity and revisions, 19 ratio code-specific authority gaps, period/issuer selection, downstream effects on UI/CSV/AI and corporate actions. The source-observed first-versus-last ratio record difference and 1-of-16 partial Health example are not approved corrections. FSD-01–FSD-12 are proposed, application fixtures NOT RUN; selected synthetic arithmetic was separately recomputed. D03/D04/D08/D09/D10/D12 remain open, including authoritative codebook, licensed scope, exchange calendar and source precedence. No finance/provider definitions or implementation selected.

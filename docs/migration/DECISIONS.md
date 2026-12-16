@@ -41,6 +41,10 @@ Owner explicitly approved the UI/UX/component/style documentation PR, self-revie
 
 Owner explicitly approved the P0 deep storage migration documentation PR, update to S01–S08 and proposed M01–M19 fixtures, self-review/CI and conditional merge to main, then continuation of P0 provider semantics and financial data verification. IndexedDB is an evaluation candidate only; no storage implementation or technology choice approved. [Evidence and open questions](evidence/P0/storage-migration-deep-review.md) and [migration contract](DATA-MIGRATION.md) record the legacy empty-list rollback hazard, read-before-write, idempotency/commit, conflict, privacy and alert delivery proposals. No approval of origin/deployment, actual provider access, data transfer, dependency, financial correction, formula/unit assumption, consent, retention, migration schema, rollback strategy or Phase 1. D02/D03/D06/D07/D08/D09/D10/D11 remain OPEN outside existing scoped approvals.
 
+## Scoped provider/financial discovery approval — 2026-12-16
+
+Owner explicitly approved the P0 Provider Semantics & Financial Data Verification documentation PR, FSD-01–FSD-12 proposed fixture inventory, self-review/CI and conditional merge to main, then scoped read-only P0 Independent Financial Oracle & Verification Architecture discovery. See [provider semantics and financial data verification](evidence/P0/provider-semantics-and-financial-data.md). No approval of provider access or selection, unit/scale/period/adjustment interpretation, data usage or redistribution rights, API or cache policy, fees/rounding, financial methodology/coverage, tolerance, dependency, production source or Phase 1. D03/D04/D08/D09/D10/D12 remain OPEN (D08 existing F14 approval only); D05/D06 dependencies remain OPEN. Source observations and synthetic arithmetic do not establish authoritative definitions, rights, actual app test results or financial gate clearance.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |

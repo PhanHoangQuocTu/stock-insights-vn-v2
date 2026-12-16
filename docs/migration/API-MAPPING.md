@@ -2,6 +2,8 @@
 
 Status: migration specification; product implementation not started. Baselines: V1 `0119642e3c4da48b7f4e1b81aa97252e3e4db06d`, V2 `54bd40459e6d060cdc76ddc65f9483d547e752c2`. See [decision register](../migration/DECISIONS.md) for unresolved items and [legacy integration evidence](evidence/P0/legacy-integrations.md) for the pinned edge/direct AI matrix, four product MCP contracts and risk/fixture backlog L01–L06.
 
+See [provider semantics and financial data verification](evidence/P0/provider-semantics-and-financial-data.md) for the expanded provider/data inventory, observed scale/freshness/period/adjustment and source-specific cache differences, proposed FSD-01–FSD-12, rights/reliability questions and authoritative evidence required. No new provider, field interpretation, contract or publication right is approved. Carry verified source, instrument, period, as-of, revision and availability through the normalized boundary; the specific schema, policy and selection rules remain proposals pending D03/D04/D10.
+
 Initial map uses actual V1 handler filenames. Keep existing same-origin /api paths as compatibility endpoints initially; internal domain names are V2 conventions. Confirm exact method, parameters, shape, origin behavior, status, cache headers, units and callers from pinned code before implementation. Never assume a provider response from its name.
 
 | V1 handler | Proposed V2 Route Handler | Domain | Required behavior to verify |
