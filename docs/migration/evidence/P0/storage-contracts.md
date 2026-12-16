@@ -46,3 +46,7 @@ These are static findings or conditional consequences; reproduce in deterministi
 ## Status
 
 PASS for named pinned source/key/shape inventory and static risk identification; runtime reproduction, full key enumeration, exact legacy/rollback migration design, fee/field/consent decisions, independent review and product verification remain BLOCKED/NOT RUN. Preserve originals, derive schema and fixture plan before P6; no implementation, no data repair and no P1 authorization. See [verification map](verification-map.md).
+
+## Follow-up checkpoint — 2026-12-16
+
+[Deep storage migration review](storage-migration-deep-review.md) extends S01–S08 with repo-wide scoped inventory reported by local Codex, targeted reviewer source corroboration, reversible migration and rollback hazards, privacy boundaries and M01–M19 proposed synthetic fixture matrix. Static enumeration is not deployed storage or browser evidence; runtime reproduction, provider/owner semantics, implementation and independent product review remain pending. IndexedDB is evaluation only, no technology decision or P1 authorization.
