@@ -36,3 +36,7 @@ Score 1–5 per criterion using explicitly documented observed evidence (1 poor,
 - After approval, update D01-F and design tokens/config plan, rerun regression and theme/SEO/performance checks.
 
 No ranking benefit is promised by choosing a particular font. Readable text, stable rendering and meaningful server-rendered content are the goals.
+
+## P0 vendored asset inspection — 2026-12-16
+
+See [component/style evidence §5 and §10](../migration/evidence/P0/component-and-style-inventory.md) for the exact pinned font blob IDs, bytes and cmap/fvar/name findings. Both current Geist WOFF files are Version 1.200, wght 100–900 (400 default), but lack tested Vietnamese code points including ơ, ư, ắ, ệ, ộ, ờ, ữ and ₫, plus U+0309/U+0323. The checkpoint reviewer independently decoded the same blobs and reproduced the coverage findings. V1 package lock versions are not exact font-face revisions; V1 binary subsets/license still need reproducible evidence. Font fallback/shaping, payload, preloading, LCP/CLS, contrast and controlled comparison are NOT RUN. Evaluate complete essential glyph coverage before a permanent font selection; actual transferred font bytes/format (not assumed WOFF2) must be measured. No final D01-F choice, dependency change or asset replacement approved.
