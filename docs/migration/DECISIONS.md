@@ -57,6 +57,10 @@ Owner approved the P0 SEO, SSR & Dynamic Routing Deep Review documentation PR, r
 
 Owner approved the P0 Server Reliability, Caching & Performance Deep Review documentation PR, retention of all 74 existing risk/fixture IDs plus SRP-01–SRP-06 (80 distinct proposed specifications), self-review, CI and conditional merge; next scoped read-only P0 Font, Design System & Accessibility Deep Review. See [reliability evidence](evidence/P0/server-reliability-caching-performance-deep-review.md). No rendering strategy, cache infrastructure, TTL, freshness, retry, deadline, rate-limit policy, provider quota or SLO/performance budget approved. D02/D03/D04/D05/D06/D07/D08/D09/D10/D12 remain open outside prior scoped approvals; D01-F final font choice open, D11 partial, D13–D16 unchanged. No source changes, new runner/dependency, provider request, load test, deployment, product gate waiver or Phase 1.
 
+## Scoped font, design system and accessibility discovery approval — 2026-12-16
+
+Owner approved the P0 Font, Design System & Accessibility Deep Review documentation PR, retaining 80 earlier risk/fixture IDs plus FDA-01–FDA-07 (87 distinct proposed specifications), self-review, CI and conditional merge; next scoped read-only P0 Security, Privacy & Deployment Readiness. See [font/design/accessibility evidence](evidence/P0/font-design-system-accessibility-deep-review.md). D01-F remains OPEN. No final font pair, font asset, palette, typography token or performance budget approved. D01 theme/brand direction unchanged; D02–D12 open outside existing recorded scope; D11 partial, D13–D16 unchanged. No source, dependency, live request, test runner, deployment, product gate waiver or Phase 1.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |

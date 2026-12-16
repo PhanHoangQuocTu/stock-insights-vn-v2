@@ -166,3 +166,13 @@ Next: P0 Server Reliability, Caching & Performance Deep Review. P1 NO-GO.
 | VFY-057 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs PR keeping 74 prior and SRP-01–SRP-06, self-review/CI/conditional merge, proceed read-only Font, Design System & Accessibility Deep Review. | APPROVED docs only; rendering strategy/cache infra/TTL/freshness/retry/deadline/rate-limit/quota/SLO/performance budgets remain open; no implementation or phase promotion. |
 
 Next: P0 Font, Design System & Accessibility Deep Review. D01-F final selection open. G00 incomplete; P1 NO-GO.
+
+## P0 font, design system and accessibility checkpoint — 2026-12-16
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-058 | PR #16 merge/main a06fff97e20ce0fe917b9591a4b221627cf68d23 | [Main CI 49771234520](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49771234520) success at exact SHA, both Quality and builds and Docker image; remote refs identical to pins; owner terminal confirmed local sync and clean trees. | PASS scoped base CI/pin alignment; not product certification. |
+| VFY-059 | P0 font, design system and accessibility; V1 pinned 0119642, V2 a06fff97e20ce0fe917b9591a4b221627cf68d23 | [font, design system and accessibility deep review](../migration/evidence/P0/font-design-system-accessibility-deep-review.md): local read-only report records 611 V1/433 V2 matched lines across 13/7 files, cache integrity and existing artifacts. Delivery self-review independently verified raw WOFF Git blob SHA/bytes, 645/648 actual cmap entries excluding U+FFFF terminal segment, 98/187 coverage for both, missing ₫, tnum/mono advances, calculated neutral contrast pairs and read selected formatter/theme/form/Storybook/V1 accessibility script risks; V1 package pins/imports verified, not candidate A cache files/original tarballs. 57 + 17 + 6 + 7 = 87 distinct proposed IDs. | PASS selected static source/binary/arithmetic/ID checks only. Local artifact provenance, actual fonts/shaping/contrast, browser/assistive technology/financial UI fixtures, lab/field performance and independent product review NOT RUN/BLOCKED. |
+| VFY-060 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs PR keeping original 80 and FDA-01–FDA-07, self-review/CI/conditional merge, next read-only Security, Privacy & Deployment Readiness. | APPROVED docs only; D01-F OPEN, no final font pair/assets/palette/typography tokens/performance budgets, product change or phase promotion. |
+
+Next: P0 Security, Privacy & Deployment Readiness. D01-F OPEN; G00 incomplete; P1 NO-GO.
