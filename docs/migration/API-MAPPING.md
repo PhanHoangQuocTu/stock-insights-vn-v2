@@ -1,6 +1,6 @@
 # API and BFF migration
 
-Status: migration specification; product implementation not started. Baselines: V1 `0119642e3c4da48b7f4e1b81aa97252e3e4db06d`, V2 `54bd40459e6d060cdc76ddc65f9483d547e752c2`. See [decision register](../migration/DECISIONS.md) for unresolved items.
+Status: migration specification; product implementation not started. Baselines: V1 `0119642e3c4da48b7f4e1b81aa97252e3e4db06d`, V2 `54bd40459e6d060cdc76ddc65f9483d547e752c2`. See [decision register](../migration/DECISIONS.md) for unresolved items and [legacy integration evidence](evidence/P0/legacy-integrations.md) for the pinned edge/direct AI matrix, four product MCP contracts and risk/fixture backlog L01–L06.
 
 Initial map uses actual V1 handler filenames. Keep existing same-origin /api paths as compatibility endpoints initially; internal domain names are V2 conventions. Confirm exact method, parameters, shape, origin behavior, status, cache headers, units and callers from pinned code before implementation. Never assume a provider response from its name.
 
