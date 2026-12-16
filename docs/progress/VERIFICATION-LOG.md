@@ -116,3 +116,13 @@ Continue scoped read-only UI/component/style and storage discovery. No phase pro
 | VFY-042 | Owner D08/F14 decision 2026-12-16 | [Decision](../migration/DECISIONS.md) and [feature matrix](../migration/FEATURE-MATRIX.md): grouped term browsing parity; defer new search to later enhancement; owner separately approved this docs PR, self-review, CI and conditional merge. | APPROVED scoped clarification only; other D08 decisions open; no product changes or phase promotion. |
 
 Next: deep storage migration review, scoped read-only; do not repeat passing baseline audits or access real user records. P1 NO-GO.
+
+## P0 deep storage checkpoint — 2026-12-16
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-043 | PR #11 merge/main 2dec9d0d39997c539aadb142927ca95156ace856 | [Main CI 49736467607](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49736467607) success, exact SHA run, Quality and builds and Docker image success; remote V1/V2 main refs identical to pins. Owner terminal reported V2 fast-forward and both working trees clean. | PASS scoped base CI and pin alignment; no product certification. |
+| VFY-044 | P0 deep storage discovery; V1 pinned 0119642, V2 2dec9d0d39997c539aadb142927ca95156ace856 | [Deep review](../migration/evidence/P0/storage-migration-deep-review.md): local managed read-only report with inventory and 939 V1/563 V2 sampled lines (15/11 files) matched pinned Git blobs; S01–S08 and M01–M19; reviewer separately corroborated high-risk Git source branches (legacy fallback, stored BUY total, SELL clamp, price cache/time, watchlist refresh, alert eligibility/side effects, V2 hook/theme/session, worker/consent). Illustrative synthetic gross P&L +80 vs -120 for inconsistent stored basis (not code execution or fee semantics). | PASS named static samples and arithmetic only; inventory completeness independent recount, synthetic browser fixtures, actual rollback, cross-tab convergence, policy and product gates NOT RUN/BLOCKED. No actual personal storage accessed. |
+| VFY-045 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs checkpoint and 19 proposed fixtures, self-review/CI/conditional merge, continue provider semantics and financial data verification; IndexedDB evaluation only. | APPROVED for docs and next read-only task; no dependency/storage implementation, consumer/provider/financial policy closure, live requests or phase promotion. |
+
+Next: P0 provider semantics/rights, financial data verification and unresolved oracle evidence in a safe scoped read-only session; P1 NO-GO.

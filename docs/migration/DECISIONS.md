@@ -37,6 +37,10 @@ Owner explicitly delegated PR creation, implementation of scoped work, deep veri
 
 Owner explicitly approved the UI/UX/component/style documentation PR, self-review, CI verification and conditional merge to main, while continuing Phase 0 only. Owner confirmed F14 keeps existing V1 parity: the grouped Glossary directory and term navigation, content, internal links and invalid-term behavior; new Glossary search is deferred to a later enhancement, not a migration requirement. Reason: pinned V1 Glossary index has no search control; earlier feature matrix wording overstated parity. See [component/style evidence](evidence/P0/component-and-style-inventory.md) and [feature matrix](FEATURE-MATRIX.md). Acceptance: vi/en grouped browsing, links, term page and real invalid-term 404; no search implementation or deletion of existing behavior. Other D08 questions remain OPEN; no P1 authorization or unrelated scope/permission changes.
 
+## Scoped storage discovery approval — 2026-12-16
+
+Owner explicitly approved the P0 deep storage migration documentation PR, update to S01–S08 and proposed M01–M19 fixtures, self-review/CI and conditional merge to main, then continuation of P0 provider semantics and financial data verification. IndexedDB is an evaluation candidate only; no storage implementation or technology choice approved. [Evidence and open questions](evidence/P0/storage-migration-deep-review.md) and [migration contract](DATA-MIGRATION.md) record the legacy empty-list rollback hazard, read-before-write, idempotency/commit, conflict, privacy and alert delivery proposals. No approval of origin/deployment, actual provider access, data transfer, dependency, financial correction, formula/unit assumption, consent, retention, migration schema, rollback strategy or Phase 1. D02/D03/D06/D07/D08/D09/D10/D11 remain OPEN outside existing scoped approvals.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |
