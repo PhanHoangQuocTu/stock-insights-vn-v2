@@ -34,3 +34,7 @@ Status: PARTIAL / NO-GO for product implementation. Scope: owner-provided termin
 | ENV-R09 | P0 | Finish required Phase 0 evidence register, applicable gates, independent review and owner authorization before P1. |
 
 This is a historical readiness snapshot; current work/status belongs in [task board](../progress/TASK-BOARD.md) and [verification log](../progress/VERIFICATION-LOG.md). No CI or test changes. [Phase 0 readiness](PHASE-0-READINESS.md) still defines required evidence and GO conditions. See [compatibility](RUNTIME-COMPATIBILITY.md) and [security](RUNTIME-SECURITY.md).
+
+## Consolidated Phase 0 runtime readiness — 2026-12-16
+
+[Final readiness and decision review](../migration/evidence/P0/final-phase-0-readiness-and-decision-review.md) reconciles MR-01–MR-06 and ENV-R01–ENV-R09 against historical owner evidence and the latest read-only local observations. Delivery self-review separately reconciled the 17 canonical names against paired tracked adapters and exact remote pins; that is static, not native smoke or permissions proof. MR-01 and MR-04 retain their historical scoped DONE status; MR-02/03/05/06 and affected ENV gaps remain. Effective host/MCP/hooks and scoped V2 writer/reviewer isolation remain BLOCKED where required; selected runtime recheck, actual independent review and explicit owner scope before writes. No local settings, permissions, tooling, index or skill changes; D11 partial, D16 unchanged.
