@@ -19,7 +19,7 @@ All rows initially INVENTORIED, not VERIFIED. Route prefix is /{vi|en}; index st
 | F11 | Watchlist /watchlist | Watchlist | no | add/remove, refresh, cached snapshots, empty, CSV |
 | F12 | PriceAlertContext | Watchlist/shared client island | no | create/remove/trigger/clear, permission, no duplicate alerts or unnecessary polling |
 | F13 | Compare /compare | Compare | no | up to three symbols, picker, aligned rows, consistent values |
-| F14 | Glossary /glossary and /glossary/:slug | Glossary | yes | search/navigation, term contents, internal links, invalid term |
+| F14 | Glossary /glossary and /glossary/:slug | Glossary | yes | grouped term browsing/navigation, term contents, internal links, invalid term; new search deferred (owner D08/F14, 2026-12-16) |
 | F15 | Guide /guide | Guide | yes | content, progress, anchor/navigation behavior |
 | F16 | About /about | About | yes | methods, data, author, FAQ, principles |
 | F17 | Privacy /privacy and Terms /terms | Legal | yes | exact approved legal/disclaimer copy, language |
@@ -32,3 +32,5 @@ All rows initially INVENTORIED, not VERIFIED. Route prefix is /{vi|en}; index st
 Each row requires V1 expected behavior, fixture SHA, V2 test IDs, screenshots/DOM evidence when applicable, independent reviewer and status. Any defect in V1: separate issue and owner-approved behavior change, not hidden in migration. Verify finer subfeatures (e.g. P&L rounding and CSV schema) against code; this table is not exhaustive proof.
 
 D14/D15: feature parity measures verified user-visible behavior and approved external contracts, not duplication of Vite or Lovable infrastructure. Excluded implementation artifacts are not missing product features; any removal of an actual user-facing capability or external contract requires separate explicit scope decision. See [legacy exclusions](LEGACY-EXCLUSIONS.md) and [dynamic SEO](../seo/DYNAMIC-SEO-ARCHITECTURE.md). F09 AI report remains mandatory via non-Lovable server BFF; do not replace missing configuration with fake analysis.
+
+Further scoped source mapping and interaction acceptance: [P0 component/style inventory](evidence/P0/component-and-style-inventory.md). F14 search was not present in the pinned V1 index; owner confirmed grouped browsing parity and deferred search. No change to index policy or other feature scope.

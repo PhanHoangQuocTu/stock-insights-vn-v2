@@ -20,3 +20,7 @@ Each new public component: typed props, variant/size/defaults, semantic HTML, ac
 
 ## Review gate
 PR includes inventory of reused/adapted/new components and owner layer, server/client boundary reasoning, browser DOM/a11y evidence, bundle before/after when changing heavy client dependencies. Delete duplicate only when callers/tests migrated; do not remove unused boilerplate globally without scope. Check translation length, empty states, error isolation, hydration and Storybook.
+
+## P0 static checkpoint
+
+See [component and style evidence](../migration/evidence/P0/component-and-style-inventory.md) for the scoped inventory, feature mappings and risk register. The finance presentation boundary must receive an explicit availability/validity state, normalized units, precision convention, provenance and applicable timestamp before any formatter. A valid zero must never be substituted for missing or invalid data. Existing generic number helpers default to zero fallback for invalid input, USD/en-US and ratio input for percentage formatting; do not reuse these defaults as an implicit market contract. Use typed views and shared number/status conventions, not new calculation engines in components. Verify parity, raw HTML and accessibility before product acceptance; no product implementation authorized here.
