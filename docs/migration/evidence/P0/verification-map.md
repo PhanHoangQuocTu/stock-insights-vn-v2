@@ -64,3 +64,7 @@ Pinned [package.json](https://github.com/PhanHoangQuocTu/stock-insights-vn/blob/
 ## Follow-up fixture traceability
 
 The [independent financial oracle and verification architecture](independent-financial-oracle-and-verification-architecture.md) records 57 proposed risk/fixture IDs across A/C/L/S/M/FSD families and maps them to existing gates and verification layers. Retain the 18-script V1 assertion map separately. Application fixtures and independent product review remain NOT RUN; no new runner or CI job is approved.
+
+## Scoped SEO verification traceability
+
+[SEO, SSR and dynamic routing deep review](seo-ssr-dynamic-routing-deep-review.md) adds SEO-01–SEO-17 to the existing 57 risk/fixture IDs (74 distinct specifications total, no replacement or renumbering). Map to F/A/L/S/M/FSD and G01–G10 as applicable; retain the exact URL TSV and the 18-script V1 assertion map. Repository-set and selected source corroboration PASS; all actual SEO application fixtures, production-mode HTTP/browser, performance and independent product review NOT RUN/BLOCKED. No new test runner, dependency or CI job approved.

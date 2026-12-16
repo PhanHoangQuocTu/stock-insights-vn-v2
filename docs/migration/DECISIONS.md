@@ -49,6 +49,10 @@ Owner explicitly approved the P0 Provider Semantics & Financial Data Verificatio
 
 Owner approved the P0 Independent Financial Oracle & Verification Architecture documentation PR, keeping all 57 risk/fixture IDs, self-review/CI and conditional merge, followed by scoped read-only P0 SEO, SSR & Dynamic Routing Deep Review. See [oracle evidence](evidence/P0/independent-financial-oracle-and-verification-architecture.md). No approval of methodology, provider semantics, fees, rounding, tick rules, numerical tolerances, provider access/rights, new test runner, source changes, publication or Phase 1. D03/D04/D08/D09/D10/D12 remain open outside recorded approvals; independent product review remains mandatory.
 
+## Scoped SEO, SSR and dynamic routing discovery approval — 2026-12-16
+
+Owner approved the P0 SEO, SSR & Dynamic Routing Deep Review documentation PR, retaining all 57 existing risk/fixture IDs and adding SEO-01–SEO-17, self-review, CI and conditional merge; next scoped read-only P0 Server Reliability, Caching & Performance Deep Review. See [SEO evidence](evidence/P0/seo-ssr-dynamic-routing-deep-review.md). Preserve F09 parity: Stock Detail explicitly generates; standalone symbol/deep-link automatically requests when context is ready. No new URL membership, rendering strategy, TTL, cache infrastructure or AI trigger behavior change approved. D02/D03/D04/D05/D06/D07/D08/D09/D10/D12 remain open outside recorded approvals; D14/D15/D16 unchanged. No application changes, new runner, provider calls, live crawl, deployment or Phase 1.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |

@@ -146,3 +146,13 @@ Next: P0 independent financial oracle and verification architecture; no product 
 | VFY-051 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): documentation PR preserving all 57 IDs, self-review, CI and conditional merge, next scoped read-only SEO/SSR/dynamic routing review. | APPROVED docs only; methodology/provider semantics/fees/rounding/tick rules/tolerances remain open; no implementation or phase promotion. |
 
 Next: P0 SEO, SSR & Dynamic Routing Deep Review. G00 incomplete; P1 NO-GO.
+
+## P0 SEO, SSR and dynamic routing checkpoint — 2026-12-16
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-052 | PR #14 merge/main 632df47452145c7f55eed44f094ba7fc83590e5d | [Main CI 49759565360](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49759565360) success at exact SHA, Quality and builds and Docker image; merge tree identical to tested head, remote V1/V2 match pins, owner terminal confirmed clean sync. | PASS scoped base CI/pin alignment; not product certification. |
+| VFY-053 | P0 SEO/SSR/dynamic routing; V1 pinned 0119642, V2 632df47452145c7f55eed44f094ba7fc83590e5d | [SEO, SSR and dynamic routing deep review](../migration/evidence/P0/seo-ssr-dynamic-routing-deep-review.md): owner local read-only report 2,061 V1/348 V2 lines matched pinned blobs in 34/12 files; delivery review separately parsed pinned XML/TSV/rewrite/entity inputs: 1,370 unique URLs, 685 pairs, 4,110 correct alternates and 1,370 date matches, zero missing/extra/duplicates, exact 624/33/19 rewrite sets, confirmed identity gaps and selected source risks; all 57 prior and 17 SEO IDs retained. | PASS static source/set samples only; installed framework internals attributed to local report; actual deployment, raw HTTP/browser, G05, performance, product/integrated fixtures and independent review NOT RUN/BLOCKED. |
+| VFY-054 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs PR retaining 57 existing plus SEO-01–SEO-17, F09 parity, self-review/CI/conditional merge, next scoped Server Reliability, Caching & Performance Deep Review. | APPROVED docs only; no URL membership, rendering strategy, TTL, cache infrastructure, product implementation, gate waiver or phase promotion. |
+
+Next: P0 Server Reliability, Caching & Performance Deep Review. P1 NO-GO.
