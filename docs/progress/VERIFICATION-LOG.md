@@ -156,3 +156,13 @@ Next: P0 SEO, SSR & Dynamic Routing Deep Review. G00 incomplete; P1 NO-GO.
 | VFY-054 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs PR retaining 57 existing plus SEO-01–SEO-17, F09 parity, self-review/CI/conditional merge, next scoped Server Reliability, Caching & Performance Deep Review. | APPROVED docs only; no URL membership, rendering strategy, TTL, cache infrastructure, product implementation, gate waiver or phase promotion. |
 
 Next: P0 Server Reliability, Caching & Performance Deep Review. P1 NO-GO.
+
+## P0 server reliability, caching and performance checkpoint — 2026-12-16
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-055 | PR #15 merge/main b67e81b6693192229534d9dc8384a0a6d421fa7d | [Main CI 49766584560](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49766584560) success at exact SHA, both Quality and builds and Docker image; both remote refs identical to pins; owner terminal confirmed sync and clean trees. | PASS scoped base CI/pin alignment; not product certification. |
+| VFY-056 | P0 reliability, cache and performance; V1 pinned 0119642, V2 b67e81b6693192229534d9dc8384a0a6d421fa7d | [server reliability, caching and performance deep review](../migration/evidence/P0/server-reliability-caching-performance-deep-review.md): owner local managed read-only report records 2,098 V1 and 464 V2 matched lines across 23/10 files, with pnpm read-only lock fallback and runtime limits. Delivery reviewer separately read pinned board/cache/company/browser paths, corroborated selected deadline/body, shape collision, waiter cancellation, repeat-probe and stale-as-live risks, corrected guarded last-good eviction/receipt distinction, computed 648/1,296 full cold-load requests and six index BFF requests, verified 57 + 17 + 6 distinct IDs. | PASS selected source and synthetic arithmetic/ID-set checks only. All application fixtures, performance/load/HTTP/browser, topology/provider/rights, full runtime containment and independent product review NOT RUN/BLOCKED. |
+| VFY-057 | Owner scoped approval 2026-12-16 | [Decision](../migration/DECISIONS.md): docs PR keeping 74 prior and SRP-01–SRP-06, self-review/CI/conditional merge, proceed read-only Font, Design System & Accessibility Deep Review. | APPROVED docs only; rendering strategy/cache infra/TTL/freshness/retry/deadline/rate-limit/quota/SLO/performance budgets remain open; no implementation or phase promotion. |
+
+Next: P0 Font, Design System & Accessibility Deep Review. D01-F final selection open. G00 incomplete; P1 NO-GO.

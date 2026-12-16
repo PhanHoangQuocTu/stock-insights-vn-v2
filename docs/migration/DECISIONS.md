@@ -53,6 +53,10 @@ Owner approved the P0 Independent Financial Oracle & Verification Architecture d
 
 Owner approved the P0 SEO, SSR & Dynamic Routing Deep Review documentation PR, retaining all 57 existing risk/fixture IDs and adding SEO-01–SEO-17, self-review, CI and conditional merge; next scoped read-only P0 Server Reliability, Caching & Performance Deep Review. See [SEO evidence](evidence/P0/seo-ssr-dynamic-routing-deep-review.md). Preserve F09 parity: Stock Detail explicitly generates; standalone symbol/deep-link automatically requests when context is ready. No new URL membership, rendering strategy, TTL, cache infrastructure or AI trigger behavior change approved. D02/D03/D04/D05/D06/D07/D08/D09/D10/D12 remain open outside recorded approvals; D14/D15/D16 unchanged. No application changes, new runner, provider calls, live crawl, deployment or Phase 1.
 
+## Scoped server reliability, caching and performance discovery approval — 2026-12-16
+
+Owner approved the P0 Server Reliability, Caching & Performance Deep Review documentation PR, retention of all 74 existing risk/fixture IDs plus SRP-01–SRP-06 (80 distinct proposed specifications), self-review, CI and conditional merge; next scoped read-only P0 Font, Design System & Accessibility Deep Review. See [reliability evidence](evidence/P0/server-reliability-caching-performance-deep-review.md). No rendering strategy, cache infrastructure, TTL, freshness, retry, deadline, rate-limit policy, provider quota or SLO/performance budget approved. D02/D03/D04/D05/D06/D07/D08/D09/D10/D12 remain open outside prior scoped approvals; D01-F final font choice open, D11 partial, D13–D16 unchanged. No source changes, new runner/dependency, provider request, load test, deployment, product gate waiver or Phase 1.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |
