@@ -27,7 +27,8 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 12. [P0 font, design system and accessibility evidence](evidence/P0/font-design-system-accessibility-deep-review.md) (static observations, proposed fixtures; no product acceptance).
 13. [P0 security, privacy and deployment readiness evidence](evidence/P0/security-privacy-deployment-readiness.md) (sanitized source and proposed boundary checks; no product gate pass).
 
-14. [Final Phase 0 readiness and decision review](evidence/P0/final-phase-0-readiness-and-decision-review.md) (consolidated evidence and owner agenda; independent review pending, P1 NO-GO).
+14. [Final Phase 0 readiness and decision review](evidence/P0/final-phase-0-readiness-and-decision-review.md) (consolidated evidence and owner agenda at historical discovery base; P1 NO-GO).
+15. [Phase 0 independent sequential review](evidence/P0/independent-sequential-review.md) (reviewer-scoped evidence, ISR dispositions, candidate subcase proposal and separate exact PR #19 CI; P0 findings and owner decision resolution next, no P1 authorization).
 
 ## Precedence
 
