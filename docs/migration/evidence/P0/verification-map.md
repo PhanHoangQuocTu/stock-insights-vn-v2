@@ -96,3 +96,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## Writer/verifier readiness planning traceability — 2026-12-17
 
 [writer and verifier environment readiness planning](writer-verifier-environment-readiness-planning.md) maps selected-profile synthetic allow/deny, hook/tool, filesystem/Git, loopback/egress, privacy/evidence and D16 handoff checks to existing SPD-07 and MR/ENV requirements; planned baseline and F14/F19 candidate assertions/deferrals remain under existing IDs and gates. No new canonical risk/fixture IDs, no whole-parent credit, no application execution, no new runner or dependency. All 94 application fixtures NOT RUN. Next Authorization 1 — read-only host capability preflight, preparation and later probes/verification separately authorized.
+
+## Host capability inventory traceability — 2026-12-17
+
+[host capability inventory](host-capability-inventory.md) records owner host metadata and sequential attestation under existing MR/ENV, ISR-01/02, D11/D16 and SPD-07 prerequisites. Candidate preparation authorized under Authorization 1 only. No new IDs, no whole-parent credit, no actual containment, pinned verifier run or product fixture execution. All 94 application fixtures NOT RUN; retain all 18 legacy rows. Authorization 2 separately gated.
