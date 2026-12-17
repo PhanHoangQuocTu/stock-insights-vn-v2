@@ -36,6 +36,8 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 
 18. [host capability inventory](evidence/P0/host-capability-inventory.md) (owner-host metadata, conditional Bubblewrap direction and authorized synthetic-only preparation; containment and P1 not authorized).
 
+19. [synthetic environment preparation and containment test plan](evidence/P0/synthetic-environment-preparation-and-containment-test-plan.md) (owner-reported synthetic preparation and scoped A2A core experiment, no execution evidence yet; A2B/A2C and P1 not authorized).
+
 ## Precedence
 
 Owner-confirmed scope and decisions, mandatory correctness/security/privacy constraints, AGENTS.md and linked shared contracts govern all agents. Domain contracts refine general rules. Existing V2 conventions apply unless an approved migration decision explicitly supersedes them. Examples and external tools are advisory. If rules conflict or a material fact is missing, stop the affected work and ask; an owner exception cannot turn known incorrect data or a critical failed gate into a passing result. V1 defines existing behavior, not V2 structure. Unknown or contradictory facts require owner clarification before affected implementation; unrelated discovery can continue. Do not silently interpret a proposal as approved implementation.

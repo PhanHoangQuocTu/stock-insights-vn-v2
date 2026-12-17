@@ -100,3 +100,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## Host capability inventory traceability — 2026-12-17
 
 [host capability inventory](host-capability-inventory.md) records owner host metadata and sequential attestation under existing MR/ENV, ISR-01/02, D11/D16 and SPD-07 prerequisites. Candidate preparation authorized under Authorization 1 only. No new IDs, no whole-parent credit, no actual containment, pinned verifier run or product fixture execution. All 94 application fixtures NOT RUN; retain all 18 legacy rows. Authorization 2 separately gated.
+
+## Synthetic preparation and containment traceability — 2026-12-17
+
+[synthetic environment preparation and containment test plan](synthetic-environment-preparation-and-containment-test-plan.md) records owner-reported A1 preparation and two artifact digests. CP-01–CP-15 map proposed core observations to existing SPD-07, MR/ENV, ISR-01/02 and D11/D16; no new fixture IDs, no whole-parent credit. A2A only authorized, probes NOT RUN at this checkpoint. A2B/A2C and baseline verification separately gated; all 94 application fixtures NOT RUN. Preserve all 18 legacy mapping rows.

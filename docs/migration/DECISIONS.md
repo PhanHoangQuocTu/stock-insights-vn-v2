@@ -85,6 +85,10 @@ Owner approved the [writer and verifier environment readiness planning](evidence
 
 Owner confirmed prior StockFlow authoring sessions and associated workers stopped; approved [host capability inventory](evidence/P0/host-capability-inventory.md) documentation PR preserving 22 feature IDs, 94 risk/fixture IDs, 18 legacy mappings and 1,370 baseline localized URLs; self-review, exact-head CI and conditional merge. Owner accepts Bubblewrap as conditional preferred mechanism and authorizes Authorization 1 synthetic-only preparation, completion of offline artifact candidate manifest and fresh owner-private root. No changes to host permissions, AppArmor or sysctl, sudo, installs/downloads, private V1 admission to unverified profiles, Authorization 2 probes or P1 implementation. Final profile, browser, offline completeness, effective isolation, exact candidate policies, P0 closure and P1 GO remain separately gated. D11 PARTIAL; all OPEN/PARTIAL rows and D16 unchanged.
 
+### Synthetic preparation and scoped Authorization 2A — 2026-12-17
+
+Owner approved [synthetic environment preparation and containment test plan](evidence/P0/synthetic-environment-preparation-and-containment-test-plan.md) documentation PR preserving 22 feature IDs, 94 risk/fixture IDs, 18 legacy mappings and 1,370 baseline URLs; self-review, exact-head CI and conditional merge. Owner accepts reported A1 preparation, artifact digests and five synthetic role twins; offline completeness remains PARTIAL. Owner approves A2A core containment probes CP-01–CP-15, disposable synthetic copies and synthetic loopback endpoints only. No real source V1/V2 mounts, sudo, AppArmor/sysctl/host permission changes, Internet in probes, installs/dependency execution, AI Agents, Node/pnpm or browser. A2B/A2C unapproved. No product implementation, P0 closure or P1 GO. All existing OPEN/PARTIAL decisions and D16 remain unchanged.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |
