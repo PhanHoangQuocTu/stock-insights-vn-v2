@@ -30,6 +30,8 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 14. [Final Phase 0 readiness and decision review](evidence/P0/final-phase-0-readiness-and-decision-review.md) (consolidated evidence and owner agenda at historical discovery base; P1 NO-GO).
 15. [Phase 0 independent sequential review](evidence/P0/independent-sequential-review.md) (reviewer-scoped evidence, ISR dispositions, candidate subcase proposal and separate exact PR #19 CI; P0 findings and owner decision resolution next, no P1 authorization).
 
+16. [findings disposition and owner decision resolution](evidence/P0/findings-disposition-and-owner-decision-resolution.md) (owner-accepted finding classifications, bounded proposal, decision gaps and next read-only writer/verifier readiness planning; no P1 authorization).
+
 ## Precedence
 
 Owner-confirmed scope and decisions, mandatory correctness/security/privacy constraints, AGENTS.md and linked shared contracts govern all agents. Domain contracts refine general rules. Existing V2 conventions apply unless an approved migration decision explicitly supersedes them. Examples and external tools are advisory. If rules conflict or a material fact is missing, stop the affected work and ask; an owner exception cannot turn known incorrect data or a critical failed gate into a passing result. V1 defines existing behavior, not V2 structure. Unknown or contradictory facts require owner clarification before affected implementation; unrelated discovery can continue. Do not silently interpret a proposal as approved implementation.
