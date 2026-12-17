@@ -214,3 +214,13 @@ Next: Phase 0 Findings Disposition & Owner Decision Resolution; Preserve baselin
 | VFY-070 | Owner scoped approval 2026-12-17 | [Decision](../migration/DECISIONS.md): documentation only, accepted ISR classification and bounded candidate direction; preserve 22/94/18/1,370, OPEN/PARTIAL decisions and no production changes. Self-review, CI and conditional merge; next read-only P0 Writer & Verifier Environment Readiness Planning. | APPROVED documentation and planning scope only. Exact slice decisions, environment execution, P0 closure and P1 GO separate. |
 
 Next: P0 Writer & Verifier Environment Readiness Planning. G00 closure BLOCKED; P0 IN PROGRESS; P1 NO-GO.
+
+## P0 writer and verifier environment readiness planning — 2026-12-17
+
+| ID | Task / revision / environment | Evidence and result | Status / limitation |
+| --- | --- | --- | --- |
+| VFY-071 | PR #21 exact head/merge at fbde6e8d8f86c61e9e41d256303ed411a02b19c6 | [PR #21 CI 49967629213](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49967629213) at 6f6e59876a5a94a8411c79f83b3499d92a4f1a8a and [main CI 49967988370](https://github.com/PhanHoangQuocTu/stock-insights-vn-v2/actions/runs/49967988370) at fbde6e8d8f86c61e9e41d256303ed411a02b19c6; both Quality and builds / Docker image success; remote pins match and 11 Markdown paths, merge tree equals tested head. | PASS exact hosted boilerplate CI and revision attribution only. |
+| VFY-072 | Owner-supplied local read-only Codex planning report at PR #21 | [writer and verifier environment readiness planning](../migration/evidence/P0/writer-verifier-environment-readiness-planning.md): local clean pins, six RO paths via mount IDs/statvfs and denied write-access checks, one visible runtime; Node/Next/RTK observed, pnpm launcher unexecuted and graph open failure. Proposed isolation/profile, synthetic-probe and baseline contract. Delivery corroborates canonical 22/94/18/1,370 and original baseline delta (46 commits / 113 governance paths). | PASS scoped static/evidence reconciliation; no host-wide containment, actual probe, pinned verifier execution or independent readiness sign-off. All 94 application fixtures NOT RUN. |
+| VFY-073 | Owner scoped approval 2026-12-17 | [Decision](../migration/DECISIONS.md): documentation and architecture direction, D16, six stages, four adjustments; exact CI and conditional merge; next Authorization 1 — read-only host capability preflight. | APPROVED docs and read-only host inventory only. No actual profile preparation, permissions change, installs, containment probes, build/test/browser or P1. |
+
+Next: Authorization 1 — read-only host capability preflight; G00 closure BLOCKED, P0 IN PROGRESS, P1 NO-GO.

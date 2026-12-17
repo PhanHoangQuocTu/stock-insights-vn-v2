@@ -32,6 +32,8 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 
 16. [findings disposition and owner decision resolution](evidence/P0/findings-disposition-and-owner-decision-resolution.md) (owner-accepted finding classifications, bounded proposal, decision gaps and next read-only writer/verifier readiness planning; no P1 authorization).
 
+17. [writer and verifier environment readiness planning](evidence/P0/writer-verifier-environment-readiness-planning.md) (owner-accepted environment plan and staged authorization; next read-only host capability preflight, no profile creation or P1 GO).
+
 ## Precedence
 
 Owner-confirmed scope and decisions, mandatory correctness/security/privacy constraints, AGENTS.md and linked shared contracts govern all agents. Domain contracts refine general rules. Existing V2 conventions apply unless an approved migration decision explicitly supersedes them. Examples and external tools are advisory. If rules conflict or a material fact is missing, stop the affected work and ask; an owner exception cannot turn known incorrect data or a critical failed gate into a passing result. V1 defines existing behavior, not V2 structure. Unknown or contradictory facts require owner clarification before affected implementation; unrelated discovery can continue. Do not silently interpret a proposal as approved implementation.
