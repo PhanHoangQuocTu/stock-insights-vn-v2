@@ -128,3 +128,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## Disposable VM feasibility and direct isolation traceability — 2026-12-18
 
 [Disposable VM feasibility and QEMU/KVM direct isolation plan](disposable-vm-feasibility-and-qemu-kvm-direct-isolation-plan.md) records owner read-only feasibility metadata PASS; direct VM feasibility PARTIAL; KVM open/ioctl, actual confinement and native guest NOT RUN. Map fresh alternative evidence to existing CP-01–CP-15 and TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02, D11/D16. Local bounded 6/6 A2A, 5/5 CLI diagnostics and R1/R2 bootstrap BLOCKED retained as historical evidence; no cross-environment or whole-parent credit. All 94 canonical application fixtures NOT RUN, 18 legacy mapping rows retained; no new canonical IDs, no execution or permission expansion.
+
+## QEMU/KVM artifact provenance and host containment metadata — 2026-12-18
+
+[QEMU/KVM artifact provenance and host containment metadata](qemu-kvm-artifact-provenance-and-host-containment-metadata.md) records owner-reported read-only artifact and cgroup metadata PASS; actual signed provenance, firmware/loader identity and containment PARTIAL; no KVM or VM execution. Preserve existing CP-01–CP-15, TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02 and D11/D16 mapping. No cross-environment or whole-parent credit. 94 application fixtures NOT RUN, 18 legacy rows retained, no new canonical IDs.
