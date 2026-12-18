@@ -147,3 +147,7 @@ Owner approved [QEMU/KVM official artifact provenance and runtime closure plan](
 ### Static runtime dependency inventory and gap resolution planning — 2026-12-18
 
 Owner approved [Static Runtime Dependency Inventory and Minimal Runtime Closure](evidence/P0/static-runtime-dependency-inventory-and-gap-resolution-plan.md) documentation PR/self-review/CI/conditional merge and read-only gap resolution/minimal runtime closure research. No further artifact acquisition, installation, execution, probes, security or permission changes, VM, KVM opening, A2C/A3 or Phase 1. No closure of any existing OPEN/PARTIAL decisions; D11 PARTIAL, D16 unchanged.
+
+### Runtime dependency gap resolution and minimal provenance planning — 2026-12-18
+
+Owner approved [Runtime Dependency Gap Resolution & Minimal Runtime Provenance Plan](evidence/P0/runtime-dependency-gap-resolution-and-minimal-provenance-plan.md) documentation PR, self-review, exact-head CI and conditional merge, and only read-only loader alias/minimal provenance planning. No further package acquisition, installation, QEMU/KVM/VM/probes, security/permission changes, A2C/A3 or P1. System Bubblewrap candidate BLOCKED by dated official security evidence, not a new owner-approved design choice. All existing OPEN/PARTIAL decisions unchanged; D11 PARTIAL, D16 unchanged.
