@@ -112,3 +112,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## Authorization 2B local runtime preflight traceability — 2026-12-18
 
 [Authorization 2B local runtime preflight](authorization-2b-local-runtime-preflight.md) records TB-01 scoped static metadata and official selected-artifact comparison 6/6; actual launch/mounts/handoff pending, TB-02–TB-08 NOT RUN. Existing SPD-07, MR-02/03/05/06, relevant ENV-R01–R09, ISR-01/02 and D11/D16 scope retained; no new canonical IDs, whole-parent credit or application run. All 94 application fixtures NOT RUN; 18 mapping rows unchanged. A2B actual runtime/tools and later stages separately gated.
+
+## Authorization 2B offline compatibility and tool-boundary traceability — 2026-12-18
+
+[Authorization 2B offline runtime compatibility and tool-boundary plan](authorization-2b-offline-runtime-compatibility-and-tool-boundary-plan.md) records TB-01 bounded 5/5 diagnostic startup/help/schema/lifecycle and existing TB-02–TB-08 future active assertion plan (NOT RUN). SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02, D11/D16 links retained; no whole-parent credit, new canonical fixture IDs or actual application execution. 94 fixtures NOT RUN and 18 mapping rows unchanged.

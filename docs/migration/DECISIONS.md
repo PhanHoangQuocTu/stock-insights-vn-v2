@@ -97,6 +97,10 @@ Owner confirmed all related authoring sessions and workers stopped during the su
 
 Owner approved scoped read-only local runtime preflight (Codex first), then [Authorization 2B local runtime preflight](evidence/P0/authorization-2b-local-runtime-preflight.md) documentation PR, self-review, exact-head CI and conditional main merge. Owner explicitly allowed downloading the exact official Codex 0.179.0 release package solely for checksum comparison, no install or execution. Preserve all feature/risk/legacy/URL baselines and OPEN/PARTIAL decisions. Actual runtime launch, tool/containment probes, model requests, real source admission, configuration/permission changes, A2C/A3 and later stages remain unapproved. D11 PARTIAL and D16 unchanged; no P0 closure or P1 GO.
 
+### Authorization 2B offline runtime compatibility and tool-boundary planning — 2026-12-18
+
+Owner approved synthetic-only offline Codex 0.179.0 startup/version/help/schema/lifecycle diagnostics; initial agent-process blocker and successful bounded 5/5 retry recorded. Owner approved [Authorization 2B offline runtime compatibility and tool-boundary plan](evidence/P0/authorization-2b-offline-runtime-compatibility-and-tool-boundary-plan.md) documentation PR, self-review, exact-head CI and conditional main merge; preserve all baselines and OPEN/PARTIAL decisions. Authorization for offline tool-boundary verification is planning only; no live app-server/RPC/tool probes, model requests, real source admission, A2C/A3 or P1. D11 PARTIAL, D16 unchanged; no P0 closure.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |
