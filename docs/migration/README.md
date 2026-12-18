@@ -40,6 +40,8 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 
 20. [Authorization 2A core containment results and Authorization 2B plan](evidence/P0/authorization-2a-core-containment-results-and-2b-plan.md) (bounded A2A 6/6 owner evidence with prior failures; A2B planning only, no phase advance).
 
+21. [Authorization 2B local runtime preflight](evidence/P0/authorization-2b-local-runtime-preflight.md) (owner static metadata; hosted official archive comparison 6/6 selected hashes; runtime feasibility PARTIAL, containment NOT RUN, no phase advance).
+
 ## Precedence
 
 Owner-confirmed scope and decisions, mandatory correctness/security/privacy constraints, AGENTS.md and linked shared contracts govern all agents. Domain contracts refine general rules. Existing V2 conventions apply unless an approved migration decision explicitly supersedes them. Examples and external tools are advisory. If rules conflict or a material fact is missing, stop the affected work and ask; an owner exception cannot turn known incorrect data or a critical failed gate into a passing result. V1 defines existing behavior, not V2 structure. Unknown or contradictory facts require owner clarification before affected implementation; unrelated discovery can continue. Do not silently interpret a proposal as approved implementation.
