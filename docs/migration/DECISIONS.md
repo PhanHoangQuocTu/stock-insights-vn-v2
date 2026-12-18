@@ -89,6 +89,10 @@ Owner confirmed prior StockFlow authoring sessions and associated workers stoppe
 
 Owner approved [synthetic environment preparation and containment test plan](evidence/P0/synthetic-environment-preparation-and-containment-test-plan.md) documentation PR preserving 22 feature IDs, 94 risk/fixture IDs, 18 legacy mappings and 1,370 baseline URLs; self-review, exact-head CI and conditional merge. Owner accepts reported A1 preparation, artifact digests and five synthetic role twins; offline completeness remains PARTIAL. Owner approves A2A core containment probes CP-01–CP-15, disposable synthetic copies and synthetic loopback endpoints only. No real source V1/V2 mounts, sudo, AppArmor/sysctl/host permission changes, Internet in probes, installs/dependency execution, AI Agents, Node/pnpm or browser. A2B/A2C unapproved. No product implementation, P0 closure or P1 GO. All existing OPEN/PARTIAL decisions and D16 remain unchanged.
 
+### Authorization 2A bounded results and scoped Authorization 2B planning — 2026-12-18
+
+Owner confirmed all related authoring sessions and workers stopped during the successful A2A run; approved [Authorization 2A core containment results and Authorization 2B plan](evidence/P0/authorization-2a-core-containment-results-and-2b-plan.md) documentation PR, self-review, exact-head CI and conditional main merge. Preserve 22 feature IDs, 94 risk/fixture IDs, 18 legacy mappings, 1,370 baseline URLs, and all OPEN/PARTIAL decisions. Record A2A bounded 6/6 owner evidence and earlier blocked attempts; no host-wide, model/runtime/tool, browser, independent or product certification. Owner authorizes A2B planning only. No A2B execution or activation, model transport, real source admission, A2C/A3, P0 closure or P1. D11 PARTIAL and D16 unchanged.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |
