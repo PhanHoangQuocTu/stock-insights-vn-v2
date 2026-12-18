@@ -93,6 +93,10 @@ Owner approved [synthetic environment preparation and containment test plan](evi
 
 Owner confirmed all related authoring sessions and workers stopped during the successful A2A run; approved [Authorization 2A core containment results and Authorization 2B plan](evidence/P0/authorization-2a-core-containment-results-and-2b-plan.md) documentation PR, self-review, exact-head CI and conditional main merge. Preserve 22 feature IDs, 94 risk/fixture IDs, 18 legacy mappings, 1,370 baseline URLs, and all OPEN/PARTIAL decisions. Record A2A bounded 6/6 owner evidence and earlier blocked attempts; no host-wide, model/runtime/tool, browser, independent or product certification. Owner authorizes A2B planning only. No A2B execution or activation, model transport, real source admission, A2C/A3, P0 closure or P1. D11 PARTIAL and D16 unchanged.
 
+### Authorization 2B local runtime preflight and artifact comparison — 2026-12-18
+
+Owner approved scoped read-only local runtime preflight (Codex first), then [Authorization 2B local runtime preflight](evidence/P0/authorization-2b-local-runtime-preflight.md) documentation PR, self-review, exact-head CI and conditional main merge. Owner explicitly allowed downloading the exact official Codex 0.179.0 release package solely for checksum comparison, no install or execution. Preserve all feature/risk/legacy/URL baselines and OPEN/PARTIAL decisions. Actual runtime launch, tool/containment probes, model requests, real source admission, configuration/permission changes, A2C/A3 and later stages remain unapproved. D11 PARTIAL and D16 unchanged; no P0 closure or P1 GO.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |

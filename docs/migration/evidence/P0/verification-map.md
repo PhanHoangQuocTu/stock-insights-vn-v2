@@ -108,3 +108,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## Authorization 2A results and Authorization 2B planning traceability — 2026-12-18
 
 [Authorization 2A core containment results and Authorization 2B plan](./authorization-2a-core-containment-results-and-2b-plan.md) records bounded CP-01–CP-15 owner-reported samples 6/6 (r3); prior CP-11/CP-13 failure evidence retained, exact PID1 and synthetic child lifecycle sampled, negative control detected. Operational TB-01–TB-08 proposed only; map to existing SPD-07, MR-02/03/05/06, relevant ENV-R01–R09, ISR-01/02 and D11/D16. No new canonical IDs, no whole-parent credit, no independent runtime/tool/browser certification. All 94 application fixtures NOT RUN; retain all 18 legacy rows. A2B planning only; next request owner-approved exact local/runtime preflight; A2B/A2C/A3 execution separately gated.
+
+## Authorization 2B local runtime preflight traceability — 2026-12-18
+
+[Authorization 2B local runtime preflight](authorization-2b-local-runtime-preflight.md) records TB-01 scoped static metadata and official selected-artifact comparison 6/6; actual launch/mounts/handoff pending, TB-02–TB-08 NOT RUN. Existing SPD-07, MR-02/03/05/06, relevant ENV-R01–R09, ISR-01/02 and D11/D16 scope retained; no new canonical IDs, whole-parent credit or application run. All 94 application fixtures NOT RUN; 18 mapping rows unchanged. A2B actual runtime/tools and later stages separately gated.
