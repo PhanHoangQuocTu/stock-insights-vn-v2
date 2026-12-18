@@ -143,3 +143,7 @@ Owner approved [QEMU/KVM artifact provenance review and containment readiness pl
 ### QEMU/KVM official artifact provenance and runtime dependency closure planning — 2026-12-18
 
 Owner approved [QEMU/KVM official artifact provenance and runtime closure plan](evidence/P0/qemu-kvm-official-artifact-provenance-and-runtime-closure-plan.md) documentation PR, self-review, exact-head CI and conditional merge, and read-only Runtime Dependency Closure & Host Containment Planning. Exact eight archive verification PASS within reported scope, no additional package download/installation, QEMU or KVM/device opening, VM creation, probes, permission/security changes, A2C/A3 or Phase 1. No firmware/image/resource policy selection, no decision closures. D11 PARTIAL, D16 and all existing OPEN/PARTIAL decisions unchanged.
+
+### Static runtime dependency inventory and gap resolution planning — 2026-12-18
+
+Owner approved [Static Runtime Dependency Inventory and Minimal Runtime Closure](evidence/P0/static-runtime-dependency-inventory-and-gap-resolution-plan.md) documentation PR/self-review/CI/conditional merge and read-only gap resolution/minimal runtime closure research. No further artifact acquisition, installation, execution, probes, security or permission changes, VM, KVM opening, A2C/A3 or Phase 1. No closure of any existing OPEN/PARTIAL decisions; D11 PARTIAL, D16 unchanged.

@@ -140,3 +140,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## QEMU/KVM official artifact provenance and runtime dependency closure planning — 2026-12-18
 
 [QEMU/KVM official artifact provenance and runtime closure plan](qemu-kvm-official-artifact-provenance-and-runtime-closure-plan.md) records owner-reported exact archive provenance PASS (8/8, 143 regular + 7 links, zero mismatches); no runtime closure/cross-environment or whole-parent containment credit. CP-01–CP-15, TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02, D11/D16 retained. 94 application fixtures NOT RUN, 18 legacy rows unchanged; no new canonical IDs or execution authorization.
+
+## Static runtime dependency inventory and gap resolution planning — 2026-12-18
+
+[Static Runtime Dependency Inventory and Minimal Runtime Closure](static-runtime-dependency-inventory-and-gap-resolution-plan.md) records bounded owner read-only inventory PASS, 200 ELF/744 edges/36 module candidates and seven open gap rows; no actual dependency, security, containment or guest certification. CP-01–CP-15, TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02, D11/D16 retained; 94 application fixtures NOT RUN, 18 legacy rows unchanged, no new canonical IDs.
