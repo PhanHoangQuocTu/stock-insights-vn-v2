@@ -49,6 +49,7 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 24. [Authorization 2B nested namespace audit and disposable VM plan](evidence/P0/authorization-2b-nested-namespace-audit-and-disposable-vm-plan.md) (read-only owner audit, R2 CAP_SYS_ADMIN denial; cause PARTIAL, conditional disposable VM research/planning only).
 
 25. [Disposable VM feasibility and QEMU/KVM direct isolation plan](evidence/P0/disposable-vm-feasibility-and-qemu-kvm-direct-isolation-plan.md) (owner feasibility inventory, QEMU/KVM installed metadata, version-pinned public research; direct isolation proposal only, no VM or probes).
+26. [QEMU/KVM artifact provenance and host containment metadata](evidence/P0/qemu-kvm-artifact-provenance-and-host-containment-metadata.md) (owner static metadata and provenance/containment planning; exact package and firmware identity, effective containment and resource limits unresolved).
 
 ## Precedence
 
