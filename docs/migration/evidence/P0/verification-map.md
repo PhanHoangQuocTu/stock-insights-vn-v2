@@ -144,3 +144,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## Static runtime dependency inventory and gap resolution planning — 2026-12-18
 
 [Static Runtime Dependency Inventory and Minimal Runtime Closure](static-runtime-dependency-inventory-and-gap-resolution-plan.md) records bounded owner read-only inventory PASS, 200 ELF/744 edges/36 module candidates and seven open gap rows; no actual dependency, security, containment or guest certification. CP-01–CP-15, TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02, D11/D16 retained; 94 application fixtures NOT RUN, 18 legacy rows unchanged, no new canonical IDs.
+
+## Runtime dependency gap resolution and minimal provenance planning — 2026-12-18
+
+[Runtime Dependency Gap Resolution & Minimal Runtime Provenance Plan](runtime-dependency-gap-resolution-and-minimal-provenance-plan.md) records owner bounded root reachability/gap inventory PASS, one root alias gap and local-only provenance PARTIAL, current system Bubblewrap security BLOCKED. CP-01–CP-15, TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02 and D11/D16 retained. A2A samples historical only; no whole-parent or cross-environment credit. 94 application fixtures NOT RUN and 18 legacy mappings unchanged; no new canonical IDs or execution authorization.

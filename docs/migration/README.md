@@ -54,6 +54,8 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 28. [QEMU/KVM official artifact provenance and runtime closure plan](evidence/P0/qemu-kvm-official-artifact-provenance-and-runtime-closure-plan.md) (8/8 official archive verification, 143 regular/7 link matches, no mismatch; read-only dependency and containment planning, no execution).
 29. [Static Runtime Dependency Inventory and Minimal Runtime Closure](evidence/P0/static-runtime-dependency-inventory-and-gap-resolution-plan.md) (200 ELF candidates, 744 edges, seven gap rows; static root-vs-module classification plan only).
 
+30. [Runtime Dependency Gap Resolution & Minimal Runtime Provenance Plan](evidence/P0/runtime-dependency-gap-resolution-and-minimal-provenance-plan.md) (51 root candidates, 42 local-only package owners, one loader alias gap; system Bubblewrap security BLOCKED; read-only planning only).
+
 ## Precedence
 
 Owner-confirmed scope and decisions, mandatory correctness/security/privacy constraints, AGENTS.md and linked shared contracts govern all agents. Domain contracts refine general rules. Existing V2 conventions apply unless an approved migration decision explicitly supersedes them. Examples and external tools are advisory. If rules conflict or a material fact is missing, stop the affected work and ask; an owner exception cannot turn known incorrect data or a critical failed gate into a passing result. V1 defines existing behavior, not V2 structure. Unknown or contradictory facts require owner clarification before affected implementation; unrelated discovery can continue. Do not silently interpret a proposal as approved implementation.
