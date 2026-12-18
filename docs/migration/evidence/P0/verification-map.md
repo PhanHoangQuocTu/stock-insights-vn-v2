@@ -132,3 +132,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## QEMU/KVM artifact provenance and host containment metadata — 2026-12-18
 
 [QEMU/KVM artifact provenance and host containment metadata](qemu-kvm-artifact-provenance-and-host-containment-metadata.md) records owner-reported read-only artifact and cgroup metadata PASS; actual signed provenance, firmware/loader identity and containment PARTIAL; no KVM or VM execution. Preserve existing CP-01–CP-15, TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02 and D11/D16 mapping. No cross-environment or whole-parent credit. 94 application fixtures NOT RUN, 18 legacy rows retained, no new canonical IDs.
+
+## QEMU/KVM artifact provenance review and containment readiness planning — 2026-12-18
+
+[QEMU/KVM artifact provenance review and containment readiness planning](qemu-kvm-artifact-provenance-review-and-containment-readiness-planning.md) records owner metadata PASS, local firmware/loader resolved, exact 8 archive records and 4/5 signature checks; signed Packages/archive/installed-byte chain not completed. Headroom improved at snapshot, host containment PARTIAL. Existing CP-01–CP-15, TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02, D11/D16 scope unchanged; no whole-parent or cross-environment credit. All 94 application fixtures NOT RUN, 18 legacy mappings retained; no new canonical IDs.
