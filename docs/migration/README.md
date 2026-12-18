@@ -48,6 +48,8 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 
 24. [Authorization 2B nested namespace audit and disposable VM plan](evidence/P0/authorization-2b-nested-namespace-audit-and-disposable-vm-plan.md) (read-only owner audit, R2 CAP_SYS_ADMIN denial; cause PARTIAL, conditional disposable VM research/planning only).
 
+25. [Disposable VM feasibility and QEMU/KVM direct isolation plan](evidence/P0/disposable-vm-feasibility-and-qemu-kvm-direct-isolation-plan.md) (owner feasibility inventory, QEMU/KVM installed metadata, version-pinned public research; direct isolation proposal only, no VM or probes).
+
 ## Precedence
 
 Owner-confirmed scope and decisions, mandatory correctness/security/privacy constraints, AGENTS.md and linked shared contracts govern all agents. Domain contracts refine general rules. Existing V2 conventions apply unless an approved migration decision explicitly supersedes them. Examples and external tools are advisory. If rules conflict or a material fact is missing, stop the affected work and ask; an owner exception cannot turn known incorrect data or a critical failed gate into a passing result. V1 defines existing behavior, not V2 structure. Unknown or contradictory facts require owner clarification before affected implementation; unrelated discovery can continue. Do not silently interpret a proposal as approved implementation.
