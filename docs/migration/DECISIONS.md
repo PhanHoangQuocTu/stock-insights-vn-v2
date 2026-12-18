@@ -139,3 +139,7 @@ Owner approved [QEMU/KVM artifact provenance and host containment metadata](evid
 ### QEMU/KVM artifact provenance review and containment readiness planning — 2026-12-18
 
 Owner approved [QEMU/KVM artifact provenance review and containment readiness planning](evidence/P0/qemu-kvm-artifact-provenance-review-and-containment-readiness-planning.md) documentation PR, self-review, exact-head CI and conditional merge, plus only the eight exact official Ubuntu .deb archives listed there for signed metadata/archive verification and installed-byte comparison. No installation, package execution, opening KVM, VM setup, probes, security/permission changes, private source, A2C/A3 or Phase 1. No guest image, firmware/security mode or resource control choice approved. All OPEN/PARTIAL decisions, D11 PARTIAL and D16 unchanged.
+
+### QEMU/KVM official artifact provenance and runtime dependency closure planning — 2026-12-18
+
+Owner approved [QEMU/KVM official artifact provenance and runtime closure plan](evidence/P0/qemu-kvm-official-artifact-provenance-and-runtime-closure-plan.md) documentation PR, self-review, exact-head CI and conditional merge, and read-only Runtime Dependency Closure & Host Containment Planning. Exact eight archive verification PASS within reported scope, no additional package download/installation, QEMU or KVM/device opening, VM creation, probes, permission/security changes, A2C/A3 or Phase 1. No firmware/image/resource policy selection, no decision closures. D11 PARTIAL, D16 and all existing OPEN/PARTIAL decisions unchanged.

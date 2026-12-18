@@ -51,6 +51,7 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 25. [Disposable VM feasibility and QEMU/KVM direct isolation plan](evidence/P0/disposable-vm-feasibility-and-qemu-kvm-direct-isolation-plan.md) (owner feasibility inventory, QEMU/KVM installed metadata, version-pinned public research; direct isolation proposal only, no VM or probes).
 26. [QEMU/KVM artifact provenance and host containment metadata](evidence/P0/qemu-kvm-artifact-provenance-and-host-containment-metadata.md) (owner static metadata and provenance/containment planning; exact package and firmware identity, effective containment and resource limits unresolved).
 27. [QEMU/KVM artifact provenance review and containment readiness planning](evidence/P0/qemu-kvm-artifact-provenance-review-and-containment-readiness-planning.md) (owner installed firmware and exact package metadata; signed index/archive verification and aggregate containment remain PARTIAL).
+28. [QEMU/KVM official artifact provenance and runtime closure plan](evidence/P0/qemu-kvm-official-artifact-provenance-and-runtime-closure-plan.md) (8/8 official archive verification, 143 regular/7 link matches, no mismatch; read-only dependency and containment planning, no execution).
 
 ## Precedence
 
