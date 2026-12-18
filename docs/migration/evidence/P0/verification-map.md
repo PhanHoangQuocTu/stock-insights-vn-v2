@@ -116,3 +116,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## Authorization 2B offline compatibility and tool-boundary traceability — 2026-12-18
 
 [Authorization 2B offline runtime compatibility and tool-boundary plan](authorization-2b-offline-runtime-compatibility-and-tool-boundary-plan.md) records TB-01 bounded 5/5 diagnostic startup/help/schema/lifecycle and existing TB-02–TB-08 future active assertion plan (NOT RUN). SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02, D11/D16 links retained; no whole-parent credit, new canonical fixture IDs or actual application execution. 94 fixtures NOT RUN and 18 mapping rows unchanged.
+
+## Authorization 2B bootstrap blocker traceability — 2026-12-18
+
+[Authorization 2B bootstrap blockers and nested namespace compatibility plan](authorization-2b-bootstrap-blockers-and-nested-namespace-compatibility-plan.md) records owner R1/R2 bootstrap BLOCKED (0/1 each), original integrity and exact PID1/direct-child lifecycle observations; no native sandbox or config-read acceptance. TB-01 bounded CLI diagnostic PASS retained; TB-02–TB-08 uncompleted/NOT RUN as whole assertions. Existing SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02 and D11/D16 links retained. All 94 application fixtures NOT RUN; 18 legacy mapping rows unchanged; no new canonical IDs. Nested compatibility planning only, no permission expansion or next probe approved.

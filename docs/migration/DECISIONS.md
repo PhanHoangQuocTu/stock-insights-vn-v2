@@ -101,6 +101,10 @@ Owner approved scoped read-only local runtime preflight (Codex first), then [Aut
 
 Owner approved synthetic-only offline Codex 0.179.0 startup/version/help/schema/lifecycle diagnostics; initial agent-process blocker and successful bounded 5/5 retry recorded. Owner approved [Authorization 2B offline runtime compatibility and tool-boundary plan](evidence/P0/authorization-2b-offline-runtime-compatibility-and-tool-boundary-plan.md) documentation PR, self-review, exact-head CI and conditional main merge; preserve all baselines and OPEN/PARTIAL decisions. Authorization for offline tool-boundary verification is planning only; no live app-server/RPC/tool probes, model requests, real source admission, A2C/A3 or P1. D11 PARTIAL, D16 unchanged; no P0 closure.
 
+### Authorization 2B bootstrap blockers and nested namespace compatibility — 2026-12-18
+
+Owner approved synthetic-only offline strict app-server bootstrap, initialize/initialized and config/read only; R1 and R2 both BLOCKED, original integrity and exact direct lifecycle reaps reported PASS. Owner approved [Authorization 2B bootstrap blockers and nested namespace compatibility plan](evidence/P0/authorization-2b-bootstrap-blockers-and-nested-namespace-compatibility-plan.md) documentation PR, self-review, exact-head CI and conditional merge; nested namespace compatibility research/planning only, no new host inspection or probes yet, no security-policy relaxation. D11 PARTIAL, D16 and all OPEN/PARTIAL decisions unchanged. No A2C/A3, model, private source, product implementation, P0 closure or P1 GO.
+
 ## Open decisions (do not implement affected change until clarified)
 
 | ID | Question for owner | Default safe documentation direction / blocker |

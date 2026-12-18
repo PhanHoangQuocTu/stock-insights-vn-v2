@@ -44,6 +44,8 @@ Begin with [Phase 0 readiness](../engineering/PHASE-0-READINESS.md). Read shared
 
 22. [Authorization 2B offline runtime compatibility and tool-boundary plan](evidence/P0/authorization-2b-offline-runtime-compatibility-and-tool-boundary-plan.md) (5/5 owner-reported offline diagnostics, prior blocker retained, scoped tool-boundary plan only; active tools and model NOT RUN).
 
+23. [Authorization 2B bootstrap blockers and nested namespace compatibility plan](evidence/P0/authorization-2b-bootstrap-blockers-and-nested-namespace-compatibility-plan.md) (R1/R2 BLOCKED; startup source analysis, metadata-only next-scope proposal, no host-policy changes or probes).
+
 ## Precedence
 
 Owner-confirmed scope and decisions, mandatory correctness/security/privacy constraints, AGENTS.md and linked shared contracts govern all agents. Domain contracts refine general rules. Existing V2 conventions apply unless an approved migration decision explicitly supersedes them. Examples and external tools are advisory. If rules conflict or a material fact is missing, stop the affected work and ask; an owner exception cannot turn known incorrect data or a critical failed gate into a passing result. V1 defines existing behavior, not V2 structure. Unknown or contradictory facts require owner clarification before affected implementation; unrelated discovery can continue. Do not silently interpret a proposal as approved implementation.
