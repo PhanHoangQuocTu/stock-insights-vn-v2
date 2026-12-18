@@ -104,3 +104,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## Synthetic preparation and containment traceability — 2026-12-17
 
 [synthetic environment preparation and containment test plan](synthetic-environment-preparation-and-containment-test-plan.md) records owner-reported A1 preparation and two artifact digests. CP-01–CP-15 map proposed core observations to existing SPD-07, MR/ENV, ISR-01/02 and D11/D16; no new fixture IDs, no whole-parent credit. A2A only authorized, probes NOT RUN at this checkpoint. A2B/A2C and baseline verification separately gated; all 94 application fixtures NOT RUN. Preserve all 18 legacy mapping rows.
+
+## Authorization 2A results and Authorization 2B planning traceability — 2026-12-18
+
+[Authorization 2A core containment results and Authorization 2B plan](./authorization-2a-core-containment-results-and-2b-plan.md) records bounded CP-01–CP-15 owner-reported samples 6/6 (r3); prior CP-11/CP-13 failure evidence retained, exact PID1 and synthetic child lifecycle sampled, negative control detected. Operational TB-01–TB-08 proposed only; map to existing SPD-07, MR-02/03/05/06, relevant ENV-R01–R09, ISR-01/02 and D11/D16. No new canonical IDs, no whole-parent credit, no independent runtime/tool/browser certification. All 94 application fixtures NOT RUN; retain all 18 legacy rows. A2B planning only; next request owner-approved exact local/runtime preflight; A2B/A2C/A3 execution separately gated.
