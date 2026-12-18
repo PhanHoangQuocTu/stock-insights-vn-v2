@@ -151,3 +151,7 @@ Owner approved [Static Runtime Dependency Inventory and Minimal Runtime Closure]
 ### Runtime dependency gap resolution and minimal provenance planning — 2026-12-18
 
 Owner approved [Runtime Dependency Gap Resolution & Minimal Runtime Provenance Plan](evidence/P0/runtime-dependency-gap-resolution-and-minimal-provenance-plan.md) documentation PR, self-review, exact-head CI and conditional merge, and only read-only loader alias/minimal provenance planning. No further package acquisition, installation, QEMU/KVM/VM/probes, security/permission changes, A2C/A3 or P1. System Bubblewrap candidate BLOCKED by dated official security evidence, not a new owner-approved design choice. All existing OPEN/PARTIAL decisions unchanged; D11 PARTIAL, D16 unchanged.
+
+### Loader alias resolution and exact source-version runtime admission planning — 2026-12-18
+
+Owner approved [Loader Alias Resolution & Exact Source-Version Runtime Admission Planning](evidence/P0/loader-alias-resolution-and-runtime-admission-planning.md) documentation PR/self-review/exact-head CI/conditional merge and read-only source-version/security admission research. Scope excludes package acquisition/installation, QEMU/KVM/VM/probes, security or permission changes, private source admission, A2C/A3 and P1. System Bubblewrap BLOCKED, QEMU/KVM execution admission BLOCKED pending evidence; not a selected alternative runtime or decision closure. D11 PARTIAL, D16 and all existing OPEN/PARTIAL decisions unchanged.

@@ -148,3 +148,7 @@ The [independent financial oracle and verification architecture](independent-fin
 ## Runtime dependency gap resolution and minimal provenance planning — 2026-12-18
 
 [Runtime Dependency Gap Resolution & Minimal Runtime Provenance Plan](runtime-dependency-gap-resolution-and-minimal-provenance-plan.md) records owner bounded root reachability/gap inventory PASS, one root alias gap and local-only provenance PARTIAL, current system Bubblewrap security BLOCKED. CP-01–CP-15, TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02 and D11/D16 retained. A2A samples historical only; no whole-parent or cross-environment credit. 94 application fixtures NOT RUN and 18 legacy mappings unchanged; no new canonical IDs or execution authorization.
+
+## Loader alias resolution and exact source-version runtime admission planning — 2026-12-18
+
+[Loader Alias Resolution & Exact Source-Version Runtime Admission Planning](loader-alias-resolution-and-runtime-admission-planning.md) records bounded owner static alias and exact authenticated cached metadata PASS (42/42), security disposition PARTIAL and runtime admission BLOCKED. CP-01–CP-15, TB-01–TB-08, SPD-07, MR-02/03/05/06, ENV-R01–R09, ISR-01/02 and D11/D16 retained. No whole-parent or cross-environment credit, 94 application fixtures NOT RUN, 18 legacy mappings unchanged, no new canonical IDs or execution authorization.
